@@ -302,3 +302,19 @@ button[data-toggle="popover"]:hover {
     display: block;
     border-radius: 8px;
 }
+
+/* Feature (mermaid): rendered diagrams (from ```mermaid fences; see
+   _includes/mermaid.html). Center the block and cap the SVG to the content
+   column. On slides, cap height to the fixed 1600x900 canvas so a tall
+   diagram cannot overflow the slide. */
+.mermaid {
+    text-align: center;
+    margin: 1em 0;
+}
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+.reveal .mermaid svg {
+    max-height: 55vh;   /* ~half of the deck height; tune per-diagram with %%{init}%% if needed */
+}

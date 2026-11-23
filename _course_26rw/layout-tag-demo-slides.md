@@ -47,3 +47,27 @@ Breite Textspalte (zwei Drittel) — für textlastige Folien.
 ## Ende
 
 Jede Folie: erst die `##` Überschrift, dann der Layout-Block.
+
+## Mermaid-Diagramm
+
+Feature `mermaid`: ` ```mermaid ` Blöcke werden clientseitig gerendert (siehe `_includes/mermaid.html`).
+
+```mermaid
+flowchart LR
+    A[Zotero] -->|Better BibTeX| B[YAML]
+    B --> C{Jekyll}
+    C -->|sessions| D[HTML]
+    C -->|decks| E[reveal.js]
+```
+
+## Mermaid: Sequenz
+
+Auch Sequenzdiagramme — gerendert beim ersten Anzeigen der Folie.
+
+```mermaid
+sequenceDiagram
+    participant B as Browser
+    participant M as mermaid.min.js
+    B->>M: ```mermaid Block gefunden
+    M-->>B: <svg> Diagramm
+```

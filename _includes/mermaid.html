@@ -1,0 +1,63 @@
+{% comment %}
+  Feature (mermaid): renders ```mermaid fenced code blocks as diagrams,
+  client-side, from the vendored library (assets/mermaid/mermaid.min.js — no
+  CDN dependency). Authoring: just write a ```mermaid fence in any markdown
+  body or slide.
+
+  Two contexts, one include:
+  - Pages (default layout): every block on the page renders on DOM ready.
+  - Slides (reveal layout): blocks render lazily — the visible slide's blocks
+    render at deck-ready, each slide renders on first view (slidechanged), so
+    diagrams never measure themselves inside hidden/transformed slides. In
+    ?print-pdf mode everything renders at ready so PDF export works.
+{% endcomment %}
+<script src="{{ site.baseurl }}/assets/mermaid/mermaid.min.js"></script>
+<script>
+  (function () {
+    if (!window.mermaid) { console.error('mermaid.min.js failed to load'); return; }
+
+    // startOnLoad: false — we drive rendering ourselves (see contexts above).
+    // securityLevel: 'loose' allows clickable links inside diagrams.
+    mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'default' });
+
+    // Convert every ```mermaid block under `root` into a .mermaid div, then
+    // render. textContent is used on purpose: RevealHighlight wraps slide code
+    // in <span>s, and textContent still yields the plain diagram source.
+    function renderIn(root) {
+      if (!root) { return; }
+      var blocks = root.querySelectorAll('pre > code.language-mermaid, pre > code.mermaid');
+      if (!blocks.length) { return; }
+      blocks.forEach(function (code) {
+        var div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = code.textContent;
+        code.closest('pre').replaceWith(div);
+      });
+      var nodes = root.querySelectorAll('.mermaid:not([data-processed])');
+      try {
+        mermaid.run({ nodes: Array.prototype.slice.call(nodes) });
+      } catch (err) {
+        console.error('mermaid render failed:', err);
+      }
+    }
+    window.mermaidRenderIn = renderIn;
+
+    if (window.Reveal) {
+      // Slides (reveal layout): lazy per-slide rendering.
+      if (window.location.search.indexOf('print-pdf') !== -1) {
+        // PDF export: render every slide up front so nothing is missed.
+        Reveal.on('ready', function () { renderIn(document.querySelector('.reveal .slides')); });
+      } else {
+        Reveal.on('ready', function (ev) { renderIn(ev.currentSlide); });
+        Reveal.on('slidechanged', function (ev) { renderIn(ev.currentSlide); });
+      }
+    } else {
+      // Pages: render everything once the DOM is ready.
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () { renderIn(document); });
+      } else {
+        renderIn(document);
+      }
+    }
+  })();
+</script>
