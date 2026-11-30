@@ -9,11 +9,14 @@ One shared theme, one build pipeline, each course a Jekyll **collection**.
 
 ```
 _course_<slug>/     course content (posts, slides, pages) — one dir per course
+_podcasts_<slug>/   EPISODES of that course's podcast — one dir per course (see below)
+feeds/              thin feed pages: podcast-<slug>.xml → /<slug>/podcast.xml
 _data/course_<slug>/  per-course data: sessions.csv, settings.yml, glossary.csv, zotero.yaml
 _includes/ _layouts/ _sass/ _plugins/   shared Millennial theme + revealify.rb (once)
 assets/reveal.js      shared reveal.js submodule
 assets/course-website-tools  shared tooling submodule
 assets/img/           centralized image pool (Git LFS)
+assets/audio/         episode audio (Git LFS)
 ```
 
 ## Adding a course
@@ -43,6 +46,57 @@ bin/serve                  # site tests (lint + build census), then jekyll serve
 `bin/serve` runs the LINT layer (seconds) and the BUILD census first, so
 content errors surface immediately instead of as blank pages or silent 404s.
 Plain `bundle exec jekyll serve --baseurl /courses` also still works.
+
+## Podcast per course
+
+Every course has exactly one podcast. Adding an episode is a single file; the
+page, the episode page and the RSS feed all follow from it.
+
+| Piece | Path | URL |
+|---|---|---|
+| Episode source | `_podcasts_<slug>/<N>.md` | `/<slug>/podcast/<N>` |
+| Episode collection | `podcasts_<slug>` in `_config.yml`, `permalink: /<slug>/podcast/:title` | |
+| Episode list page | `_course_<slug>/podcast.md` → `{% include podcast-episodes.html %}` | `/<slug>/podcast/` |
+| RSS feed | `feeds/podcast-<slug>.xml` → `{% include podcast-feed.xml course="<slug>" %}` | `/<slug>/podcast.xml` |
+| Channel metadata | `_data/course_<slug>/settings.yml` → `podcast:` | |
+
+Add an episode: copy `_podcasts_<slug>/_TEMPLATE.md` to `<N>.md` (N = episode
+number, which becomes the URL) and fill in the front matter:
+
+```yaml
+---
+layout: podcast
+title: "Titel der Folge"        # do NOT repeat "Folge N" — the layout adds it
+episode: 1                     # also drives the ordering in page + feed
+date: 2026-12-02               # set it: without a date Jekyll stamps the build time
+description: "Ein bis drei Sätze für den Feed."
+short_description: "Ein Satz für die Folgenliste."
+audio: "objects-de.m4a"        # bare filename → /assets/audio/ (Git LFS), or an https URL
+size: 18297535                 # bytes, optional (podcast apps expect an enclosure length)
+duration: "23:41"              # optional
+image: "candle.jpg"            # optional per-episode cover (assets/img/)
+tags: ["Religionswissenschaft"] # optional
+---
+Shownotes …
+```
+
+Notes:
+
+- **Audio**: a bare filename is served from `assets/audio/` (LFS-tracked:
+  `*.mp3`, `*.m4a`, `*.aac`, …); an `https://…` value is used verbatim, so
+  episodes can stay on an external host (Podigee, Nextcloud, …). An episode
+  without `audio` appears on the page but is skipped in the feed.
+- **Feed metadata** lives under `podcast:` in the course's `settings.yml`:
+  `title`, `author`, `description`, `cover_image` (from `assets/img/`, Apple
+  wants ≥ 1400×1400 px), `category`/`subcategory` (Apple's categories —
+  `Education`/`Courses`), `explicit`, and `owner_name`/`owner_email` (Apple
+  requires an owner e-mail at submission).
+- **Empty is fine**: a course with no episodes renders "Noch keine Folgen
+  veröffentlicht." and a valid, empty feed. The census skips empty podcast
+  collections instead of failing them.
+- The `Podcast` menu entry is enabled per course in `settings.yml` (`menu:`).
+- `_podcasts_<slug>/_TEMPLATE.md` is underscore-prefixed, so Jekyll ignores it —
+  copy it outside the collection (or rename) when you actually use it.
 
 ## Testing & CI
 

@@ -13,11 +13,18 @@
 #
 # Classification (maps output failures back to SOURCE files when possible):
 #   ERROR  — internal link → missing page (404); internal image missing;
-#            empty src attribute
+#            empty src attribute; a media source (<audio>/<video>) whose file
+#            is absent — an episode pointing at an un-uploaded or un-pulled
+#            assets/audio/ file
 #   WARN   — mixed-relative image path (../assets/img/... works on GitHub
 #            Pages but breaks extensionless local servers); backslash
 #            paths (assets\img\... break on Linux-deployed Pages); comma-
 #            joined srcs (parallaxBackgroundImage lists resolve as one URL)
+#
+# Fix hints are derived from the PATH inside the message, never from the
+# message's own punctuation: html-proofer writes "linking to <path>, which
+# does not exist", and that comma used to trigger the comma-joined-src hint
+# for every plain 404 (including audio enclosures).
 #
 # A Unicode NFD filename (e.g. wg-glühwein.jpg composed as "u" + U+0308)
 # appears as %CC%88 in the URL: the file exists on macOS but Linux-backed
@@ -90,7 +97,7 @@ module SiteChecks
                    file: rel.call(src || out_file), line: line,
                    message: "#{msg} (output: #{rel.call(out_file)})",
                    fix: fix_for(msg),
-                   sanitizer: 'rewrite the link/src to the correct path'
+                   sanitizer: sanitizer_for(msg)
         else
           warns += 1
           rep.emit severity: 'WARN', check_id: 'proof',
@@ -119,20 +126,45 @@ module SiteChecks
       end
     end
 
+    MEDIA_EXT = %w[.mp3 .m4a .aac .ogg .oga .opus .wav .flac .mp4 .m4v .mov .webm].freeze
+
+    # The path html-proofer complained about. Fixes reason about the PATH; the
+    # message's own punctuation ("linking to <path>, which does not exist")
+    # carries commas and dots that must not drive the heuristics.
+    def target_path(msg)
+      m = msg.match(/(?:linking to|internal image|internal script reference|image|src)\s+(\S+)/)
+      return nil unless m
+      m[1].sub(/[,.]\z/, '')
+    end
+
+    def media_path?(path)
+      MEDIA_EXT.include?(File.extname(path.to_s).downcase)
+    end
+
+    # What an automated fix would do. Media gets its own action so a missing
+    # episode file is not "rewritten" like a broken relative image path.
+    def sanitizer_for(msg)
+      return 'check the audio: front matter and add the file to assets/audio/' if media_path?(target_path(msg))
+      'rewrite the link/src to the correct path'
+    end
+
     def fix_for(msg)
+      path = target_path(msg).to_s
       if msg.include?('%CC')
         'NFD filename (decomposed umlaut): rename the file NFC on disk (iconv -f utf-8-mac -t utf-8) and re-commit'
-      elsif msg.include?('\\')
+      elsif media_path?(path)
+        'media file missing — check the audio:/mp3: front matter and that the file is in assets/audio/ (Git LFS: git lfs pull)'
+      elsif path.include?('\\')
         'backslash path: use forward slashes (assets/img/...) — backslashes break on Linux-deployed Pages'
-      elsif msg.include?(',') && msg.include?('does not exist')
+      elsif path.include?(',')
         'comma-joined src list resolves as ONE url — split into separate attributes or use one image'
-      elsif msg =~ %r{\.\./}
+      elsif path.start_with?('../') || msg =~ %r{\s\.\./}
         'mixed-relative path works on GitHub Pages but breaks extensionless local servers — use {{ site.baseurl }}/assets/img/...'
       elsif msg.include?('internally linking to')
         'fix or remove the internal link (target page missing from the build)'
       elsif msg.include?('has no src or srcset')
         'remove the empty <img> or set src'
-      elsif msg =~ %r{assets/img/ does not exist}
+      elsif path.match?(%r{assets/img/\z})
         'empty src attribute (image front matter unset?) — set the image or remove the <img>'
       elsif msg.include?('internal image')
         'broken relative src: a plain assets/img/... src under /courses/<course>/ 404s — use ../assets/img/... or {{ site.baseurl }}/assets/img/...'

@@ -6,6 +6,10 @@
   {%- assign session_title = m_title | strip -%}
   {%- if page.layout == "post" and session_title != "" -%}
     {%- assign page_title = session_title -%}
+  {%- elsif page.layout == "podcast" and page.episode -%}
+    {%- assign ep_word = "Episode" -%}
+    {%- if course_settings.language == "de" -%}{%- assign ep_word = "Folge" -%}{%- endif -%}
+    {%- capture page_title %}{{ ep_word }} {{ page.episode }}: {{ page.title }}{% endcapture -%}
   {%- else -%}
     {%- assign page_title = page.title -%}
   {%- endif -%}
@@ -47,6 +51,10 @@
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/syntax.css" />
   <!-- Use Atom -->
   {% feed_meta %}
+  {%- comment %} Per-course podcast feed discovery (/<slug>/podcast.xml) {% endcomment -%}
+  {%- if course_slug and course_slug != "" %}
+  <link rel="alternate" type="application/rss+xml" title="{{ course_title | default: site.title }} — Podcast" href="{{ '/' | append: course_slug | append: '/podcast.xml' | absolute_url }}" />
+  {%- endif %}
   <!-- RSS-v2.0
   <link href="{{ site.url }}{{ site.baseurl }}/rss-feed.xml" type="application/rss+xml" rel="alternate" title="{{ site.title }} | {{ site.description }}"/>
   //-->
