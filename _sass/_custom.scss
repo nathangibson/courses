@@ -221,13 +221,18 @@ button[data-toggle="popover"]:hover {
 /* Make the section a flex column so .layout-split resolves a real height:
    reveal.js sizes sections in px at runtime, but `height:100%` on a child of
    an auto-height section collapses — a flex column fixes that, with the
-   heading on top and the layout filling the rest. */
-.reveal .slides section:has(> .layout-split) {
-    display: flex;
+   heading on top and the layout filling the rest.
+   `.present` in the selector is required: reveal sets an INLINE
+   `display: block` on the current section, so the rule needs `!important`
+   to win — and scoping to `.present` keeps hidden sections hidden. */
+.reveal .slides section.present:has(> .layout-split) {
+    display: flex !important;
     flex-direction: column;
 }
-.reveal .slides section:has(> .layout-split) > .layout-split {
-    flex: 1 1 auto;
+.reveal .slides section.present:has(> .layout-split) > .layout-split {
+    flex: 1 1 0;                /* take exactly the space left below the title */
+    height: auto;               /* the base rule's height:100% would add the
+                                   title's height on top of the canvas */
     min-height: 0;              /* allow the columns to shrink */
 }
 
@@ -262,13 +267,36 @@ button[data-toggle="popover"]:hover {
 .layout-split.image-left-1-3 > .image { flex: 1 1 33%; order: -1; }
 .layout-split.image-left-1-3 > .text  { flex: 2 1 66%; }
 
-/* Keep images inside a media column from blowing out of the slide. */
-.layout-split .image img {
+/* kramdown wraps a lone image in a <p>. Give that wrapper the height of its
+   column so the image is measured against the slide's real box instead of its
+   natural pixel size (which is what pushed photos off the bottom of the
+   slide). */
+.layout-split > .image > p,
+.layout-photo-full > p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 100%;
     height: 100%;
-    object-fit: cover;         /* cover fills the column; use `object-fit: contain`
-                                  on the img to letterbox instead */
-    border-radius: 8px;        /* subtle rounded corners */
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Keep images inside a media column from blowing out of the slide: cap BOTH
+   dimensions and let the browser scale the image down proportionally.
+   The cap is in px on purpose — the reveal canvas is fixed at 1600x900
+   (_layouts/reveal.html), and a percentage height does not resolve reliably
+   inside the kramdown <p>, so a % cap silently falls back to the image's
+   natural size and runs off the slide. 720px = 900 − title, gaps, caption. */
+.layout-split .image img,
+.layout-photo-full img {
+    max-width: 100%;
+    max-height: calc(900px - 180px);
+    width: auto;
+    height: auto;
+    object-fit: contain;        /* never crop the artefact; letterbox instead */
+    border-radius: 8px;         /* subtle rounded corners */
     display: block;
     margin: 0 auto;
 }
@@ -287,18 +315,31 @@ button[data-toggle="popover"]:hover {
  *   </div>
  ********************************************************************/
 
+/* Same flex-column treatment as .layout-split: reveal sizes the section in
+   px at runtime, so `height: 100%` on the photo box would add the heading
+   height on top of the canvas and push the image off the slide. As a flex
+   item with flex-basis 0 it takes exactly the space left below the title. */
+.reveal .slides section.present:has(> .layout-photo-full) {
+    display: flex !important;
+    flex-direction: column;
+}
+
 .layout-photo-full {
     display: flex;               /* REQUIRED: makes the height + centering work */
     justify-content: center;     /* center the image horizontally */
     width: 100%;
-    height: calc(100% - 1em);    /* leave a small gap below so it doesn't touch the bottom */
-    margin: 0 auto;              /* center the container */
+    flex: 1 1 0;                 /* fill the height left under the title */
+    min-height: 0;               /* allow the box to shrink to that space */
+    margin: 0.25em auto 0;       /* small gap below the title, centered */
     box-sizing: border-box;
 }
 .layout-photo-full img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;          /* fills and centers; use object-fit:contain to letterbox */
+    max-width: 100%;            /* share the fitting rule above; sized by the
+                                   column, never by the image's natural width */
+    max-height: calc(900px - 180px);
+    width: auto;
+    height: auto;
+    object-fit: contain;
     display: block;
     border-radius: 8px;
 }
