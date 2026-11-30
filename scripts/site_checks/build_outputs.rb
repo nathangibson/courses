@@ -56,12 +56,25 @@ module SiteChecks
       collections = config['collections'] || {}
       out = {}
       collections.each do |key, val|
-        out[key] = { slug: key.sub(/\Acourse_/, ''),
-                     output: val.is_a?(Hash) ? val['output'] : false }
+        dir = File.join(root, "_#{key}")
+        # Underscore/dot-prefixed files are build-ignored (e.g. _TEMPLATE.md).
+        docs = Dir.exist?(dir) ? Dir.glob(File.join(dir, '**', '*')).reject { |p| File.basename(p).start_with?('_', '.') }.size : 0
+        out[key] = { slug: key.sub(/\Acourse_/, ''), output: val.is_a?(Hash) ? val['output'] : false,
+                     permalink: val.is_a?(Hash) ? val['permalink'] : nil, docs: docs }
       end
       out
     rescue Psych::SyntaxError
       {}
+    end
+
+    # Where a collection's output lands: derived from its own permalink pattern
+    # (/26rw/podcast/:title → _site/26rw/podcast), else from the conventional
+    # name (/26rw/ for course_26rw).
+    def output_dir(site_dir, key, rule)
+      perm = rule[:permalink].to_s
+      return File.join(site_dir, key.sub(/\Acourse_/, '')) if perm.empty?
+      rel = perm.sub(%r{\A/}, '').sub(%r{/?:title/?\z}, '')
+      File.join(site_dir, rel)
     end
 
     def check_collections_emitted(root, site_dir, rep)
@@ -69,13 +82,15 @@ module SiteChecks
       registered = registered_collections(root)
       registered.each do |key, rule|
         next unless rule[:output]
-        slug = rule[:slug]
-        emitted = Dir.glob(File.join(site_dir, slug, '**', '*.html'))
+        next if rule[:docs].zero? # registered but still empty (no episodes/pages yet) — nothing to emit
+        out_dir = output_dir(site_dir, key, rule)
+        emitted = Dir.glob(File.join(out_dir, '**', '*.html'))
         next unless emitted.empty?
         errs += 1
+        rel = out_dir.sub(%r{\A#{Regexp.escape(site_dir)}/?}, '')
         rep.emit severity: 'ERROR', check_id: 'collection-emitted',
                  file: "_#{key}", line: nil,
-                 message: "registered collection '#{key}' emitted NOTHING into _site/#{slug}/ — " \
+                 message: "registered collection '#{key}' emitted NOTHING into _site/#{rel}/ — " \
                           "every page 404s on the served site",
                  fix: 'check the collection permalink in _config.yml and that files have front matter',
                  sanitizer: nil
@@ -166,7 +181,7 @@ module SiteChecks
     def check_lfs_site(site_dir, rep)
       errs = 0
       suspicious = Dir.glob(File.join(site_dir, '**', '*')).select do |p|
-        File.file?(p) && File.size(p) < 400 && %w[.png .jpg .jpeg .gif .webp .svg .ico .woff .woff2 .ttf .mp3 .mp4 .xlsx .zip].include?(File.extname(p))
+        File.file?(p) && File.size(p) < 400 && %w[.png .jpg .jpeg .gif .webp .svg .ico .woff .woff2 .ttf .mp3 .m4a .aac .mp4 .xlsx .zip].include?(File.extname(p))
       end
       suspicious.each do |path|
         head = File.open(path, 'rb') { |f| f.read(64) }.to_s

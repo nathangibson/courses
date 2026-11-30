@@ -28,7 +28,7 @@ menu:
   - { name: "Polls", url: "poll" }
   - { name: "Zotero", url: "zotero" }
   - { name: "Chat", url: "chat" }
-#  - { name: "Podcast", url: "podcast" }
+  - { name: "Podcast", url: "podcast" }
 #  - { name: "Rückblick", url: "review" }
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
@@ -60,3 +60,15 @@ cover_image: mandala.jpg
 
 reveal-slides:
   background-opacity: 0.3
+
+# Podcast feed: /26geschichte/podcast.xml — episodes live in _podcasts_26geschichte/
+podcast:
+  title: "Debatten um eine entzauberte Gesellschaft — Podcast"
+  author: "Nathan Gibson"
+  description: "Folgen zur Geschichte, Theorie und Methodik der Religionswissenschaft (Vorlesung, WS 2026/27)."
+  cover_image: mandala.jpg     # assets/img/, min. 1400×1400 px (Apple requirement)
+  category: "Education"
+  subcategory: "Courses"
+  explicit: false
+  # owner_name: "Nathan Gibson"
+  # owner_email: "…"           # required by Apple Podcasts for submission

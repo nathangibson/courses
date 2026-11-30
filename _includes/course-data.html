@@ -14,6 +14,10 @@
   each doc's front matter and derived fields are computed by session-meta.html.)
 {%- endcomment -%}
 {%- assign course_name = page.collection -%}
+{%- if course_name and course_name contains "podcasts_" -%}
+  {%- comment %} A podcast episode belongs to its course (podcasts_26rw → course_26rw). {% endcomment -%}
+  {%- assign course_name = course_name | replace_first: "podcasts_", "course_" -%}
+{%- endif -%}
 {%- if course_name and course_name != "" and site.data[course_name] -%}
   {%- assign course_slug = course_name | remove_first: "course_" -%}
   {%- assign course_glossary = site.data[course_name].glossary -%}

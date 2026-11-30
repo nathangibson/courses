@@ -1,19 +1,40 @@
 ---
 layout: default
-title: Podcast
 ---
+{%- comment -%}
+  Single podcast episode (documents of the podcasts_<slug> collections).
+  Wordmark ("Folge"/"Episode") follows the course's settings.language.
+{%- endcomment -%}
+{%- assign ep_slug = page.collection | remove_first: "podcasts_" -%}
+{%- assign ep_key = "course_" | append: ep_slug -%}
+{%- assign ep_settings = site.data[ep_key].settings -%}
+{%- if ep_settings.language == "de" -%}
+  {%- assign ep_word = "Folge" -%}
+  {%- assign ep_all = "Alle Folgen" -%}
+{%- else -%}
+  {%- assign ep_word = "Episode" -%}
+  {%- assign ep_all = "All episodes" -%}
+{%- endif -%}
 
 <div class="post-content">
-  <h1>{{ page.title }}</h1>
-  {% if site.hide_post_date != true %} {% include post-date.html %} {% endif %}
-  {% if page.image %}
-    {% include featured-image.html %}
-  {% endif %}
+  <h1>{% if page.episode %}{{ ep_word }} {{ page.episode }}: {% endif %}{{ page.title }}</h1>
+  <p class="podcast-episode-meta">
+    {%- if page.date %}{{ page.date | date: "%d.%m.%Y" }}{% endif -%}
+    {%- if page.duration %} · {{ page.duration }}{% endif -%}
+  </p>
+  {%- if page.description %}
   <p>{{ page.description }}</p>
+  {%- endif %}
+
+  {%- if page.image %}
+  {% include featured-image.html %}
+  {%- endif %}
+
+  {% include audio.html audio=page.audio mp3=page.mp3 %}
+
   {{ content }}
-  {% include audio.html %}
+
+  <p class="podcast-back"><a href="{{ '/' | append: ep_slug | append: '/podcast/' | relative_url }}">← {{ ep_all }}</a></p>
 </div>
 
-<footer class="post-footer">
-  
-</footer>
+<footer class="post-footer"></footer>
