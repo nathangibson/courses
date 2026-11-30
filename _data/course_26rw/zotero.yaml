@@ -271,13 +271,13 @@ references:
       path: /Users/nathan/app-files/Zotero/storage/ZSR6FA36/HEB487986970.html
       key: ZSR6FA36
       type: file
-  author:
-    - family: Apostolos-Cappadona
-      given: Diane (Herausgeber)
-  chicago-bibliography: 'Apostolos-Cappadona, Diane (Herausgeber). "Religion : material religion." . http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
-  chicago-note-full: 'Diane (Herausgeber) Apostolos-Cappadona, "Religion : material religion,", http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
-  chicago-note-short: 'Apostolos-Cappadona, "Religion : material religion,"'
+  chicago-bibliography: '"Religion : material religion." . http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: ', "Religion : material religion,", http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: ', "Religion : material religion,"'
   citation-key: apostolos-cappadonaReligionMaterialReligion2016a
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
   ISBN: 978-0-02-866362-3
   issued:
     - year: 2016
@@ -291,6 +291,165 @@ references:
   title: 'Religion : material religion'
   title-short: Religion
   type: book
+  URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
+
+- id: apostolos-cappadonaReligionMaterialReligion2016b
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/9WGYRMDE/Apostolos-Cappadona - 2016 - Introduction Sensing the sacred through materiality.PDF
+      key: 9WGYRMDE
+      type: pdf
+  author:
+    - family: Apostolos-Cappadona
+      given: Diane
+  chicago-bibliography: 'Apostolos-Cappadona, Diane. "Introduction: Sensing the sacred through materiality." Religion : material religion: xv-xxxiii. http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: 'Diane Apostolos-Cappadona, "Introduction: Sensing the sacred through materiality," Religion : material religion, xv-xxxiii, http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: 'Apostolos-Cappadona, "Introduction: Sensing the sacred through..,"'
+  citation-key: apostolos-cappadonaReligionMaterialReligion2016b
+  container-title: 'Religion : material religion'
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
+  ISBN: 978-0-02-866362-3
+  issued:
+    - year: 2016
+  page: xv-xxxiii
+  publisher: Gale Cengage Learning
+  publisher-place: '[Farmington Hills, Michigan]'
+  source: COinS
+  tags:
+    - _further-reading
+    - 9-Objekte
+    - podcast
+  title: 'Introduction: Sensing the sacred through materiality'
+  type: chapter
+  URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
+
+- id: apostolos-cappadonaReligionMaterialReligion2016c
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/NPL53UCJ/Soltes - 2016 - Accessing the Sacred through the Five Senses.PDF
+      key: NPL53UCJ
+      type: pdf
+  author:
+    - family: Soltes
+      given: Ori Z.
+  chicago-bibliography: 'Soltes, Ori Z. "Accessing the Sacred through the Five Senses." Religion : material religion: 3–20. http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: 'Ori Z. Soltes, "Accessing the Sacred through the Five Senses," Religion : material religion, 3–20, http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: Soltes, "Accessing the Sacred through the..,"
+  citation-key: apostolos-cappadonaReligionMaterialReligion2016c
+  container-title: 'Religion : material religion'
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
+  ISBN: 978-0-02-866362-3
+  issued:
+    - year: 2016
+  page: 3–20
+  publisher: Gale Cengage Learning
+  publisher-place: '[Farmington Hills, Michigan]'
+  source: COinS
+  tags:
+    - _further-reading
+    - 9-Objekte
+    - podcast
+  title: Accessing the Sacred through the Five Senses
+  type: chapter
+  URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
+
+- id: apostolos-cappadonaReligionMaterialReligion2016d
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/59XJLRPM/Rennie - 2016 - Beauty and Religion.PDF
+      key: 59XJLRPM
+      type: pdf
+  author:
+    - family: Rennie
+      given: Bryan S.
+  chicago-bibliography: 'Rennie, Bryan S. "Beauty and Religion." Religion : material religion: 21–43. http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: 'Bryan S. Rennie, "Beauty and Religion," Religion : material religion, 21–43, http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: Rennie, "Beauty and Religion,"
+  citation-key: apostolos-cappadonaReligionMaterialReligion2016d
+  container-title: 'Religion : material religion'
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
+  ISBN: 978-0-02-866362-3
+  issued:
+    - year: 2016
+  page: 21–43
+  publisher: Gale Cengage Learning
+  publisher-place: '[Farmington Hills, Michigan]'
+  source: COinS
+  tags:
+    - _further-reading
+    - 9-Objekte
+    - podcast
+  title: Beauty and Religion
+  type: chapter
+  URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
+
+- id: apostolos-cappadonaReligionMaterialReligion2016e
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/3336DRX2/Apostolos-Cappadona - 2016 - The Human Figure in Religious Art.PDF
+      key: 3336DRX2
+      type: pdf
+  author:
+    - family: Apostolos-Cappadona
+      given: Diane
+  chicago-bibliography: 'Apostolos-Cappadona, Diane. "The Human Figure in Religious Art." Religion : material religion: 45–64. http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: 'Diane Apostolos-Cappadona, "The Human Figure in Religious Art," Religion : material religion, 45–64, http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: Apostolos-Cappadona, "The Human Figure in Religious..,"
+  citation-key: apostolos-cappadonaReligionMaterialReligion2016e
+  container-title: 'Religion : material religion'
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
+  ISBN: 978-0-02-866362-3
+  issued:
+    - year: 2016
+  page: 45–64
+  publisher: Gale Cengage Learning
+  publisher-place: '[Farmington Hills, Michigan]'
+  source: COinS
+  tags:
+    - _further-reading
+    - 9-Objekte
+    - podcast
+  title: The Human Figure in Religious Art
+  type: chapter
+  URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
+
+- id: apostolos-cappadonaReligionMaterialReligion2016f
+  author:
+    - family: Barrie
+      given: Thomas
+  chicago-bibliography: 'Barrie, Thomas. "The Communicative Agency of Religious Architecture." Religion : material religion: 65–85. http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-full: 'Thomas Barrie, "The Communicative Agency of Religious Architecture," Religion : material religion, 65–85, http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf'
+  chicago-note-short: Barrie, "The Communicative Agency of Religious..,"
+  citation-key: apostolos-cappadonaReligionMaterialReligion2016f
+  container-title: 'Religion : material religion'
+  editor:
+    - family: Apostolos-Cappadona
+      given: Diane
+  ISBN: 978-0-02-866362-3
+  issued:
+    - year: 2016
+  page: 65–85
+  publisher: Gale Cengage Learning
+  publisher-place: '[Farmington Hills, Michigan]'
+  source: COinS
+  tags:
+    - _further-reading
+    - 9-Objekte
+    - podcast
+  title: The Communicative Agency of Religious Architecture
+  type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
 
 - id: arielBiblicalNarrativesMessianic2016
@@ -756,6 +915,7 @@ references:
   tags:
     - _further-reading
     - 9-Objekte
+    - podcast
   title: Introductions to Digital Humanities - Religion. Volume 6, Digital Humanities and Material Religion ; An Introduction
   type: book
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fdoi.org%2F10.1515%2F9783110608755
@@ -5087,6 +5247,7 @@ references:
     - History of Religion
     - Study of Religion
     - 9-Objekte
+    - podcast
   title: Materiale Religion
   type: chapter
   URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29000335372/CourseNode/93668888136198/09_Prohl_materialeReligion.pdf
@@ -6385,6 +6546,7 @@ references:
     - _reference
     - _further-reading
     - 9-Objekte
+    - podcast
   title: The Routledge handbook of material religion
   type: book
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fwww.taylorfrancis.com%2Fbooks%2F9781351176231
