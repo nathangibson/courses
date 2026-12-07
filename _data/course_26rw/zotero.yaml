@@ -33,12 +33,12 @@ references:
   source: journals-openedition-org.proxy.ub.uni-frankfurt.de
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
     - Braco
     - Charisma
     - Charismatische Beziehung
     - Soziale Netzwerkanalyse (SNA)
-    - podcast
   title: Das Charisma-Netzwerk von Braco
   type: article-journal
   URL: https://journals.openedition.org/zjr/908
@@ -320,8 +320,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: 'Introduction: Sensing the sacred through materiality'
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
@@ -353,8 +353,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: Accessing the Sacred through the Five Senses
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
@@ -386,8 +386,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: Beauty and Religion
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
@@ -419,8 +419,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: The Human Figure in Religious Art
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
@@ -446,8 +446,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: The Communicative Agency of Religious Architecture
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Flink.gale.com%2Fapps%2Fpub%2F8NWR%2FGVRL%3Fsid%3Dgale_marc%26u%3Dsuf
@@ -623,8 +623,8 @@ references:
   source: JSTOR
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: 'Charisma and Religious Leadership: An Historical Analysis'
   title-short: Charisma and Religious Leadership
   type: article-journal
@@ -914,8 +914,8 @@ references:
   source: COinS
   tags:
     - _further-reading
+    - _podcast
     - 9-Objekte
-    - podcast
   title: Introductions to Digital Humanities - Religion. Volume 6, Digital Humanities and Material Religion ; An Introduction
   type: book
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fdoi.org%2F10.1515%2F9783110608755
@@ -1724,8 +1724,8 @@ references:
   source: Google Scholar
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: Spiritual Elite Communities in the Contemporary Middle East
   type: article-journal
   URL: https://scholarlypublications.universiteitleiden.nl/access/item%3A3458757/download
@@ -2013,8 +2013,8 @@ references:
   source: www.degruyterbrill.com
   tags:
     - _required
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: 'II.1 Charisma: Genese, Erhalt und Veralltäglichung von Autoritätsbeziehungen in Religion'
   title-short: II.1 Charisma
   type: chapter
@@ -2061,8 +2061,8 @@ references:
   source: DOI.org (Crossref)
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: Joel Osteen’s Prosperity Gospel and the Enduring Popularity of America’s “Smiling Preacher”
   type: chapter
   URL: https://www.bloomsburycollections.com/monograph?docid=b-9781350408876
@@ -2257,12 +2257,12 @@ references:
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
     - Charisma
     - Bayreuth
     - Kongress
     - Sozialwissenschaften
-    - podcast
   title: 'Charisma: Theorie - Religion - Politik'
   type: book
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9783110889796/html
@@ -2874,8 +2874,8 @@ references:
   source: content-select-com.proxy.ub.uni-frankfurt.de
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: V.3. Religionssoziologische Typenbildungen
   type: chapter
   URL: https://content-select-com.proxy.ub.uni-frankfurt.de/media/moz_viewer/57ced661-5604-4f60-84b6-2ac1b0dd2d03#chapter=8073923&page=19
@@ -5239,15 +5239,15 @@ references:
   publisher-place: Berlin
   source: www.degruyter.com
   tags:
-    - Religion
+    - _podcast
     - _required
-    - Religious Studies
+    - 9-Objekte
     - Aesthetics of Religion
     - Cultural Studies
     - History of Religion
+    - Religion
+    - Religious Studies
     - Study of Religion
-    - 9-Objekte
-    - podcast
   title: Materiale Religion
   type: chapter
   URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29000335372/CourseNode/93668888136198/09_Prohl_materialeReligion.pdf
@@ -5359,8 +5359,8 @@ references:
     - History of Religion
     - Study of Religion
     - _general
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: III.7 Meister-Jünger- und Lehrer-Schüler-Verhältnisse in der Religionsgeschichte
   type: chapter
   URL: https://doi-org.proxy.ub.uni-frankfurt.de/10.1515/9783110258936.313
@@ -5582,8 +5582,8 @@ references:
   source: ScienceDirect
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: Charisma in Max Weber’s Sociology of Religion
   type: article-journal
   URL: https://www.sciencedirect.com/science/article/pii/S0048721X99901756
@@ -6543,10 +6543,10 @@ references:
   publisher-place: London
   source: COinS
   tags:
-    - _reference
     - _further-reading
+    - _podcast
+    - _reference
     - 9-Objekte
-    - podcast
   title: The Routledge handbook of material religion
   type: book
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fwww.taylorfrancis.com%2Fbooks%2F9781351176231
@@ -6967,8 +6967,8 @@ references:
   tags:
     - Economics
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: Wirtschaft und Gesellschaft
   type: book
   URL: http://archive.org/details/wirtschaftundges00webeuoft
@@ -7272,8 +7272,8 @@ references:
   publisher-place: Paderborn
   tags:
     - _further-reading
+    - _podcast
     - 5-Gruppen
-    - podcast
   title: 3.5 Soziale Beziehungen der Menschen in den religiösen Gemeinschaften
   type: chapter
   URL: https://daten.digitale-sammlungen.de/~db/0010/bsb00107067/image_103
