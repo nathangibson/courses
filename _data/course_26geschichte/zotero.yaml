@@ -3440,8 +3440,8 @@ references:
   author:
     - family: Turner
       given: Victor
-  chicago-bibliography: 'Turner, Victor. "Betwixt and between: The liminal period in rites of passage." Betwixt and between: Patterns of masculine and feminine initiation: 3–19. http://ereserve.library.utah.edu/Annual/ANTH/4171/Loeb/betwixt.pdf'
-  chicago-note-full: 'Victor Turner, "Betwixt and between: The liminal period in rites of passage," Betwixt and between: Patterns of masculine and feminine initiation, 3–19, http://ereserve.library.utah.edu/Annual/ANTH/4171/Loeb/betwixt.pdf'
+  chicago-bibliography: 'Turner, Victor. "Betwixt and between: The liminal period in rites of passage." Betwixt and between: Patterns of masculine and feminine initiation: 3–19. https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29082026001/CourseNode/93668888136198/08-Turner+-+1987+-+Betwixt+and+between+The+liminal+period+in+rites+o.pdf'
+  chicago-note-full: 'Victor Turner, "Betwixt and between: The liminal period in rites of passage," Betwixt and between: Patterns of masculine and feminine initiation, 3–19, https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29082026001/CourseNode/93668888136198/08-Turner+-+1987+-+Betwixt+and+between+The+liminal+period+in+rites+o.pdf'
   chicago-note-short: 'Turner, "Betwixt and between: The liminal..,"'
   citation-key: turnerBetwixtLiminalPeriod1987
   container-title: 'Betwixt and between: Patterns of masculine and feminine initiation'
@@ -3461,7 +3461,7 @@ references:
   title: 'Betwixt and between: The liminal period in rites of passage'
   title-short: Betwixt and between
   type: chapter
-  URL: http://ereserve.library.utah.edu/Annual/ANTH/4171/Loeb/betwixt.pdf
+  URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29082026001/CourseNode/93668888136198/08-Turner+-+1987+-+Betwixt+and+between+The+liminal+period+in+rites+o.pdf
   zotero_language: en
 
 - id: turnerForestSymbolsAspects2014
