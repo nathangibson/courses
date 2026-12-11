@@ -40,7 +40,7 @@ module SiteChecks
   module Lint
     module_function
 
-    IMAGE_EXT = %w[.png .jpg .jpeg .gif .webp .svg .ico .mp3 .wav .ogg .woff .woff2 .ttf .eot .mov .mp4 .xlsx .zip].freeze
+    IMAGE_EXT = %w[.png .jpg .jpeg .gif .webp .svg .ico .mp3 .m4a .aac .wav .ogg .woff .woff2 .ttf .eot .mov .mp4 .xlsx .zip].freeze
 
     # ---------- helpers ----------
 
@@ -81,7 +81,8 @@ module SiteChecks
     end
 
     # Effective site URL a file will claim (for conflict detection).
-    # Order mirrors Jekyll: front-matter permalink OVERRIDES collection rule.
+    # Order mirrors Jekyll: front-matter permalink OVERRIDES collection rule,
+    # and a collection's own `permalink:` pattern (with :title) beats the default.
     def effective_dest(path, fm, collection_rule)
       return nil if fm.nil?
       permalink = fm.is_a?(Hash) ? fm['permalink'] : nil
@@ -95,12 +96,15 @@ module SiteChecks
       if (m = name.match(/\A\d{4}-\d{2}-\d{2}-(.+?)\.md\z/))
         # :title slug strips the leading ISO date and extension only —
         # Jekyll does NOT strip "-slides", so 2026-10-12-1-slides.md → "1-slides"
-        normalize_dest("/#{slug}/#{m[1]}")
+        title = m[1]
       elsif name == 'index.md'
-        normalize_dest("/#{slug}/")
+        title = ''
       else
-        normalize_dest("/#{slug}/#{name.sub(/\.md\z/, '')}")
+        title = name.sub(/\.\w+\z/, '')
       end
+      pattern = collection_rule[:permalink].to_s
+      return normalize_dest("/#{slug}/#{title}") if pattern.empty?
+      normalize_dest(pattern.gsub(':title', title))
     end
 
     def normalize_dest(dest)
@@ -150,22 +154,26 @@ module SiteChecks
                  sanitizer: nil
         return 1
       end
-      on_disk = Dir.glob(File.join(root, '_course_*')).select { |p| File.directory?(p) }
+      on_disk = Dir.glob(File.join(root, '{_course_*,_podcasts_*}')).select { |p| File.directory?(p) }
       errs = 0
       on_disk.each do |dir|
         dir_name = File.basename(dir)
-        # Config keys are course_<slug>; dirs are _course_<slug> → strip the leading underscore.
+        # Config keys are course_<slug> / podcasts_<slug>; dirs carry a leading underscore.
         matching_key = registered.keys.find { |k| k.to_s == dir_name.sub(/\A_/, '') }
         next if matching_key
         errs += 1
+        key = dir_name.sub(/\A_/, '')
+        slug = key.sub(/\A_course_/, '').sub(/\A_podcasts_/, '')
+        suggested = key.start_with?('podcasts_') ? "/#{slug}/podcast/:title" : "/#{slug}/:title"
+        kind = key.start_with?('podcasts_') ? 'podcast' : 'course'
         rep.emit severity: 'ERROR', check_id: 'unregistered-collection',
                  file: dir, line: nil,
-                 message: "course directory exists but has NO entry in _config.yml collections — " \
+                 message: "#{kind} directory exists but has NO entry in _config.yml collections — " \
                           "Jekyll builds nothing from it and every page 404s silently (jekyll#6656)",
-                 fix: "add to _config.yml:  #{dir_name.sub(/\A_/, '')}: { output: true, permalink: /#{dir_name.sub(/\A_course_/, '')}/:title }",
+                 fix: "add to _config.yml:  #{key}: { output: true, permalink: #{suggested} }",
                  sanitizer: 'append the collection block to _config.yml'
       end
-      rep.ok('unregistered-collection', "#{on_disk.size} course dir(s) on disk, all registered") if errs.zero?
+      rep.ok('unregistered-collection', "#{on_disk.size} course/podcast dir(s) on disk, all registered") if errs.zero?
       errs
     end
 
@@ -183,9 +191,9 @@ module SiteChecks
         dests[dest] << path if dest
       end
 
-      # Collection files.
+      # Collection files (course pages + podcast episodes).
       registered.each_key do |key|
-        next unless key.to_s.start_with?('course_')
+        next unless key.to_s.start_with?('course_', 'podcasts_')
         dir = File.join(root, "_#{key}")
         next unless Dir.exist?(dir)
         rule = registered[key]

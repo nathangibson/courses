@@ -18,6 +18,18 @@ collections:
   course_26comm:
     output: true
     permalink: /26comm/:title
+  # One podcast per course. Episodes live in _podcasts_<slug>/<N>.md and land
+  # at /<slug>/podcast/<N>; the per-course feed is /<slug>/podcast.xml
+  # (feeds/podcast-<slug>.xml). See README "Podcast per course".
+  podcasts_26rw:
+    output: true
+    permalink: /26rw/podcast/:title
+  podcasts_26geschichte:
+    output: true
+    permalink: /26geschichte/podcast/:title
+  podcasts_26comm:
+    output: true
+    permalink: /26comm/podcast/:title
 
 # jekyll-paginate configuration
 paginate: 50

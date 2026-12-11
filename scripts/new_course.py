@@ -345,20 +345,7 @@ STATIC_PAGES = {
         "default",
         "Podcast",
         "",
-        '<div class="post-content">\n'
-        "<h1>{{ page.title }}</h1>\n"
-        "\n"
-        "Podcast episodes will appear here.\n"
-        "\n"
-        'To subscribe to this podcast, go to your podcast player and choose "Subscribe with URL" (or similar). Then paste this URL there: {{ site.url }}{{ site.baseurl }}/podcast.xml\n'
-        "\n"
-        "{% for entry in site.podcasts %}\n"
-        "  <article>\n"
-        '    <h2><a href="{{ entry.url }}">{{ entry.title }}</a></h2>\n'
-        "    <p>{{ entry.short_description }}</p>\n"
-        "  </article>\n"
-        "{% endfor %}\n"
-        "</div>\n",
+        "{% include podcast-episodes.html %}\n",
     ),
     # redirect pages (extra = the redirect target key)
     "olat.md": ("redirect", "OLAT", "redirect: https://olat-ce.server.uni-frankfurt.de/  # TODO set the OLAT repository entry\n", ""),
@@ -473,7 +460,7 @@ menu:
   - {{ name: "Polls", url: "poll" }}
   - {{ name: "OLAT", url: "olat" }}
 #  - {{ name: "Chat", url: "chat" }}
-#  - {{ name: "Podcast", url: "podcast" }}
+  - {{ name: "Podcast", url: "podcast" }}
 #  - {{ name: "Rückblick", url: "review" }}
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
@@ -502,6 +489,18 @@ cover_image: {yq(spec.hero)}
 
 reveal-slides:
   background-opacity: 0.3
+
+# Podcast feed: /{slug}/podcast.xml — episodes live in _podcasts_{slug}/
+podcast:
+  title: {yq(spec.title + " — Podcast")}
+  author: "Nathan Gibson"
+  description: {yq(spec.description or spec.title)}
+  cover_image: {yq(spec.hero)}      # assets/img/, min. 1400×1400 px (Apple requirement)
+  category: "Education"
+  subcategory: "Courses"
+  explicit: false
+  # owner_name: "Nathan Gibson"
+  # owner_email: "…"           # required by Apple Podcasts for submission
 """
 
 
@@ -511,6 +510,46 @@ references: []
 """
 
 GLOSSARY_CSV_STUB = "term,definition,session,sessionname\n"
+
+PODCAST_EPISODE_TEMPLATE = """---
+layout: podcast
+title: "Titel der Folge"
+episode: 1
+date: 2026-12-01
+description: "Ein bis drei Sätze, die die Folge beschreiben (erscheint im Feed)."
+short_description: "Ein Satz für die Folgenliste."
+audio: "objects-de.m4a"          # bare filename → /assets/audio/ (Git LFS), or an absolute https URL
+size: 18297535                   # bytes — optional but podcast apps expect it
+duration: "23:41"                # mm:ss or hh:mm:ss — optional
+image: "candle.jpg"              # optional: cover for this episode (assets/img/)
+author: "Nathan Gibson"          # optional, defaults to the course podcast author
+tags: ["Religionswissenschaft"]  # optional iTunes categories for this item
+---
+<!--
+  Copy this file to <N>.md (N = episode number) inside _podcasts_<slug>/.
+  It publishes at /<slug>/podcast/<N> and into /<slug>/podcast.xml.
+  This underscore-prefixed file is ignored by the build.
+-->
+
+Text zur Folge (Shownotes, Gliederung, weiterführende Links).
+"""
+
+
+def podcast_feed_text(slug: str) -> str:
+    """feeds/podcast-<slug>.xml — thin page that renders the shared feed include."""
+    return (
+        "---\n"
+        "layout: null\n"
+        f"permalink: /{slug}/podcast.xml\n"
+        "sitemap: false\n"
+        "---\n"
+        "{%- comment -%}\n"
+        f"  Class podcast feed → /{slug}/podcast.xml\n"
+        f"  Episodes: _podcasts_{slug}/<N>.md\n"
+        f"  Channel metadata: _data/course_{slug}/settings.yml → podcast:\n"
+        "{%- endcomment -%}\n"
+        f'{{% include podcast-feed.xml course="{slug}" %}}\n'
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -567,22 +606,41 @@ def generate_course(spec: CourseSpec, repo: Path) -> List[str]:
     glossary_path.write_text(GLOSSARY_CSV_STUB, encoding="utf-8")
     created.append(str(glossary_path))
 
+    # 4. podcast scaffolding (one podcast per course)
+    pod_dir = repo / f"_podcasts_{spec.slug}"
+    pod_dir.mkdir(parents=True, exist_ok=True)
+    tpl_path = pod_dir / "_TEMPLATE.md"
+    if not tpl_path.exists():
+        tpl_path.write_text(PODCAST_EPISODE_TEMPLATE, encoding="utf-8")
+        created.append(str(tpl_path))
+    feed_path = repo / "feeds" / f"podcast-{spec.slug}.xml"
+    if not feed_path.exists():
+        feed_path.parent.mkdir(parents=True, exist_ok=True)
+        feed_path.write_text(podcast_feed_text(spec.slug), encoding="utf-8")
+        created.append(str(feed_path))
+
     return created
 
 
 def register_collection(spec: CourseSpec, repo: Path) -> bool:
-    """Insert the course_<slug> collection into _config.yml. Returns True if changed."""
+    """Insert course_<slug> and podcasts_<slug> into _config.yml.
+
+    Returns True if the file changed. Podcast permalinks must carry the course
+    segment (/:title alone would put episodes at the site root).
+    """
     config_path = repo / "_config.yml"
     text = config_path.read_text(encoding="utf-8")
-    key = spec.collection_name()
-    if re.search(rf"^\s+{re.escape(key)}:", text, re.MULTILINE):
-        print(f"  _config.yml already registers {key} — skipped")
+    entry = ""
+    for key, permalink in (
+        (spec.collection_name(), f"/{spec.slug}/:title"),
+        (f"podcasts_{spec.slug}", f"/{spec.slug}/podcast/:title"),
+    ):
+        if re.search(rf"^\s+{re.escape(key)}:", text, re.MULTILINE):
+            print(f"  _config.yml already registers {key} — skipped")
+            continue
+        entry += f"  {key}:\n    output: true\n    permalink: {permalink}\n"
+    if not entry:
         return False
-    entry = (
-        f"  {key}:\n"
-        f"    output: true\n"
-        f"    permalink: /{spec.slug}/:title\n"
-    )
     # insert right after the collections: line (or its comment block)
     pattern = re.compile(r"(?m)^(collections:\n)")
     if pattern.search(text):

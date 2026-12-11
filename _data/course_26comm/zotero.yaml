@@ -1,5 +1,42 @@
 ---
 references:
+- id: abdulrahmanConflictManagementPeacebuilding2008
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  attachments:
+    - title: Available Version (via Google Scholar)
+      url: http://eprints.londonmet.ac.uk/59/1/InformationSocietyAndJustice_v1n2_p185-202.pdf
+      path: /Users/nathan/app-files/Zotero/storage/QH9KBCTN/Abdulrahman and Tar - 2008 - Conflict management and peacebuilding in Africa the role of state and non-state agencies.pdf
+      key: QH9KBCTN
+      type: pdf
+  author:
+    - family: Abdulrahman
+      given: Imran
+    - family: Tar
+      given: Usman A.
+  chicago-bibliography: 'Abdulrahman, Imran, and Usman A. Tar. "Conflict management and peacebuilding in Africa: the role of state and non-state agencies." Information, society and justice journal 1, no. 2: 185–202. http://eprints.londonmet.ac.uk/59/'
+  chicago-note-full: 'Imran Abdulrahman, Usman A. Tar, "Conflict management and peacebuilding in Africa: the role of state and non-state agencies," Information, society and justice journal 1, no. 2, 185–202, http://eprints.londonmet.ac.uk/59/'
+  chicago-note-short: Abdulrahman, "Conflict management and peacebuilding in..,"
+  citation-key: abdulrahmanConflictManagementPeacebuilding2008
+  container-title: Information, society and justice journal
+  container-title-short: Inf. Soc. Justice J.
+  issue: '2'
+  issued:
+    - year: 2008
+  page: 185–202
+  publisher: Faculty of Social Sciences and Humanities, London Metropolitan University
+  source: Google Scholar
+  tags:
+    - _required
+    - 9-Peacebuilding
+  title: 'Conflict management and peacebuilding in Africa: the role of state and non-state agencies'
+  title-short: Conflict management and peacebuilding in Africa
+  type: article-journal
+  URL: http://eprints.londonmet.ac.uk/59/
+  volume: '1'
+
 - id: abu-nimerConflictResolutionCulture2001
   abstract: Recently, conflict resolution practitioners and scholars have begun exploring the application and compatibility of theory and practice to different religious and cultural contexts and conflicts. This article is aimed at, first, bridging conflict resolution and intercultural training concepts through the presentation of a training model in interreligious peacebuilding; second, examining the dynamics and participants' responses in an interreligious context to the intercultural sensitivity model, which is used in an intercultural communication training setting. The data and analysis are based on a series of workshops and interviews conducted between 1996 and 1999 with participants from diverse religious backgrounds. The narrative and stories illustrate the dynamics of the proposed training model and its impact on the participants. The analysis indicates that, with the exception of responses to the last two stages, participants in interreligious settings have similar types of responses to the Intercultural Sensitivity Model. Adaptation and integration responses not only did not exist, but were rejected by all participants on the grounds that moral, ethical, and spiritual religious dimensions would often prevent individuals from adopting integration or adaptation responses. Finally, the article proposes several questions and hypotheses to advance the research in this field.
   accessed:
@@ -29,10 +66,11 @@ references:
   publisher: Sage Publications, Ltd.
   source: JSTOR
   tags:
-    - _conflict
+    - _required
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
+    - 8-Conflict
   title: 'Conflict Resolution, Culture, and Religion: Toward a Training Model of Interreligious Peacebuilding'
   title-short: Conflict Resolution, Culture, and Religion
   type: article-journal
@@ -65,15 +103,15 @@ references:
   publisher: Routledge
   source: Taylor and Francis+NEJM
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
     - Christianity
+    - Islam
+    - Syria
     - dialogue
     - ethics
     - interfaith
-    - Islam
-    - Syria
+    - _further-reading
+    - 4-Religion
+    - _religion
   title: 'Inter-religious Dialogue in Syria: Politics, Ethics and Miscommunication'
   title-short: Inter-religious Dialogue in Syria
   type: article-journal
@@ -118,9 +156,9 @@ references:
   page: 31–40
   source: ScienceDirect
   tags:
+    - Intercultural communication
     - Ethnocentrism
     - Ethnorelativism
-    - Intercultural communication
     - Intercultural sensitivity
     - Shia Muslim
     - Sunni Muslim
@@ -162,8 +200,8 @@ references:
     - year: -2027
   language: en-GB
   tags:
-    - _further-reading
     - _required
+    - _further-reading
     - 3-Inventory
   title: Autobiography of Intercultural Encounters
   type: webpage
@@ -243,12 +281,12 @@ references:
   source: Cambridge University Press
   tags:
     - _further-reading
-    - _intercultural-competence
-    - 3-Inventory
+    - intercultural communication
     - constructivism
     - DMIS
     - ICC
-    - intercultural communication
+    - _intercultural-competence
+    - 3-Inventory
   title: A Constructivist Approach to Assessing Intercultural Communication Competence
   type: chapter
   URL: https://www-cambridge-org.proxy.ub.uni-frankfurt.de/core/books/cambridge-handbook-of-intercultural-communication/constructivist-approach-to-assessing-intercultural-communication-competence/744380352CFC917F0F0FAAAA10ECD7C8
@@ -289,16 +327,43 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _further-reading
     - _required
-    - 5-Gender
+    - _further-reading
     - Ethnopsychology
+    - 5-Gender
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
   title: Gender and culture
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/search/details/2mfxsu4xjv?request-context=plink&db=nlebk&db=nlabk#
   zotero_language: eng
+
+- id: bestManguBokkosConflicts1999
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  author:
+    - family: Best
+      given: Shadrack Gaya
+    - family: Abdulrahman
+      given: Imran
+  chicago-bibliography: 'Best, Shadrack Gaya, and Imran Abdulrahman. "The Mangu Bokkos Conflicts on the Jos Plateau." Otite & Albert (eds.): 247–273. https://scholar.google.com/scholar?cluster=8928675471683259305&hl=en&oi=scholarr'
+  chicago-note-full: Shadrack Gaya Best, Imran Abdulrahman, "The Mangu Bokkos Conflicts on the Jos Plateau," Otite & Albert (eds.), 247–273, https://scholar.google.com/scholar?cluster=8928675471683259305&hl=en&oi=scholarr
+  chicago-note-short: Best, "The Mangu Bokkos Conflicts on..,"
+  citation-key: bestManguBokkosConflicts1999
+  container-title: Otite & Albert (eds.)
+  container-title-short: Otite Albert Eds
+  issued:
+    - year: 1999
+  page: 247–273
+  source: Google Scholar
+  tags:
+    - _further-reading
+    - 9-Peacebuilding
+  title: The Mangu Bokkos Conflicts on the Jos Plateau
+  type: article-journal
+  URL: https://scholar.google.com/scholar?cluster=8928675471683259305&hl=en&oi=scholarr
 
 - id: bierbrauerg.COSCulturalOrientation2002
   abstract: 'The COS can be used to show differences in individualism/collectivism both between individuals and groups within a culture/country and between different cultures/countries. It can also differentiate between perceived cultural norms on the one hand and their individual evaluations on the other. It was based on the items of the INDCOL scale by Hui (1988) and two scales by Sinha and Verma (1987). The COS consists of two questionnaire parts with 13 items each. Reliability: Internal consistencies of Cronbach''s Alpha = .59-.82 are reported from different cultural contexts. Validity: In the two German studies, both the scales and the individual items were able to differentiate between immigrants and asylum seekers on the one hand and Germans on the other. The differences between the two immigrant groups were not significant. A further study revealed significant differences between German and Korean students. Furthermore, in comparative cultural studies in different cultures/countries, the COS was able to differentiate significantly between participants from more collectivistically and more individually oriented cultures. Further findings show connections between the collectivist orientation recorded with the COS and the perceived social support after stressful events as well as with processes of social influence.'
@@ -349,6 +414,43 @@ references:
   URL: https://www.psycharchives.org/jspui/handle/20.500.12034/322.2
   zotero_language: de
 
+- id: bisatPerceivedDriversConsequences2026
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/QRCE95UL/BISAT et al. - 2026 - Perceived Drivers, Consequences, and Reported Conflict-Resolution Mechanisms in Jos North and Jos So.pdf
+      key: QRCE95UL
+      type: pdf
+  author:
+    - family: BISAT
+      given: Samson
+    - family: NANKAP
+      given: Lamle Elias
+    - family: MCCAIN
+      given: Danny
+  chicago-bibliography: 'BISAT, Samson, Lamle Elias NANKAP, and Danny MCCAIN. "Perceived Drivers, Consequences, and Reported Conflict-Resolution Mechanisms in Jos North and Jos South, Plateau State, Nigeria." Direct Research Journal of Management and Strategic Studies 7, no. 2: 109–115. https://www.ajol.info/index.php/drjmss/article/view/340282'
+  chicago-note-full: Samson BISAT, Lamle Elias NANKAP, Danny MCCAIN, "Perceived Drivers, Consequences, and Reported Conflict-Resolution Mechanisms in Jos North and Jos South, Plateau State, Nigeria," Direct Research Journal of Management and Strategic Studies 7, no. 2, 109–115, https://www.ajol.info/index.php/drjmss/article/view/340282
+  chicago-note-short: BISAT, "Perceived Drivers, Consequences, and Reported..,"
+  citation-key: bisatPerceivedDriversConsequences2026
+  container-title: Direct Research Journal of Management and Strategic Studies
+  container-title-short: Direct Res. J. Manag. Strateg. Stud.
+  issue: '2'
+  issued:
+    - year: 2026
+  page: 109–115
+  source: Google Scholar
+  tags:
+    - _further-reading
+    - 9-Peacebuilding
+  title: Perceived Drivers, Consequences, and Reported Conflict-Resolution Mechanisms in Jos North and Jos South, Plateau State, Nigeria
+  type: article-journal
+  URL: https://www.ajol.info/index.php/drjmss/article/view/340282
+  volume: '7'
+
 - id: bluemkeSupernaturalBeliefScale2017
   abstract: "The 10-item scale measures the\ntendency to believe in supernatural entities such as immaterial agents, afterlife/otherworld\nplaces, and miraculous earthly events. The scale is intended to be a valid\nindicator of the cognitive component of religiosity, capturing ten\ncross-cultural beliefs that appear as religious themes in various religious\ncontexts in the world. The scale was first tested in English by Jong, Bluemke,\n&amp; Halberstadt (2013). The SBS aims to be applicable to people of different\nreligious standing (atheists and believers alike), across various countries,\nwith a multitude of religious backgrounds, if necessary by adapting the labels\npertaining to the supernatural entities, while not altering the essence of the\nitem content or response format. After its seminal application in New Zealand,\nand later in Croatia, among student samples with mostly a Christian cultural background,\nit was applied in Germany, yielding good reliability, a replicable factor\nstructure, and cross-cultural measurement invariance (strict invariance across\nGermans and New Zealanders). The scale showed signs of construct validity and\ncriterion validity in all samples (NZ, CRO, GER)."
   accessed:
@@ -390,11 +492,11 @@ references:
   source: DOI.org (Datacite)
   tags:
     - _further-reading
+    - faith
+    - belief
+    - 4-Religion
     - _religion
     - 3-Inventory
-    - 4-Religion
-    - belief
-    - faith
   title: Supernatural Belief Scale (SBS)
   type: article-journal
   URL: https://next.hessenbox.de/index.php/f/824771562
@@ -425,10 +527,10 @@ references:
   source: DOI.org (Datacite)
   tags:
     - _further-reading
-    - 3-Inventory
     - female labor
     - gender role
     - stereotype
+    - 3-Inventory
   title: Gender-role attitudes (ISSP 94)
   type: article-journal
   URL: http://zis.gesis.org/DoiId/zis223
@@ -504,12 +606,57 @@ references:
   source: Springer Link
   tags:
     - _further-reading
-    - _intercultural-competence
     - S-HA
+    - _intercultural-competence
   title: Verbesserung interkultureller Handlungskompetenz
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-531-92764-0_11
   zotero_language: de
+
+- id: burgessChristianityChallengeReligious2016
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  attachments:
+    - title: PDF
+      url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6DEB00D6D5B027ECAE67875948ADC8F9/9781316408643c11_p306-337_CBO.pdf/christianity_and_the_challenge_of_religious_violence_in_northern_nigeria.pdf
+      path: /Users/nathan/app-files/Zotero/storage/MKSK3GA9/Burgess and McCain - 2016 - Christianity and the Challenge of Religious Violence in Northern Nigeria.pdf
+      key: MKSK3GA9
+      type: pdf
+  author:
+    - family: Burgess
+      given: Richard
+    - family: McCain
+      given: Danny
+  chicago-bibliography: 'Burgess, Richard, and Danny McCain. "Christianity and the Challenge of Religious Violence in Northern Nigeria." Christianity and Freedom: 306–337. https://doi.org/10.1017/CBO9781316408643.012'
+  chicago-note-full: Richard Burgess, Danny McCain, "Christianity and the Challenge of Religious Violence in Northern Nigeria," Christianity and Freedom, 306–337, https://doi.org/10.1017/CBO9781316408643.012
+  chicago-note-short: Burgess, "Christianity and the Challenge of..,"
+  citation-key: burgessChristianityChallengeReligious2016
+  container-title: Christianity and Freedom
+  DOI: 10.1017/CBO9781316408643.012
+  edition: '1'
+  editor:
+    - family: Hertzke
+      given: Allen D.
+    - family: Shah
+      given: Timothy Samuel
+  ISBN: 978-1-107-12472-1 978-1-107-56188-5 978-1-316-40864-3
+  issued:
+    - year: 2016
+      month: 2
+      day: 15
+  language: en
+  page: 306–337
+  publisher: Cambridge University Press
+  source: DOI.org (Crossref)
+  tags:
+    - _required
+    - 9-Peacebuilding
+  title: Christianity and the Challenge of Religious Violence in Northern Nigeria
+  type: chapter
+  URL: https://www.cambridge.org/core/product/identifier/CBO9781316408643A020/type/book_part
+  zotero_language: en
 
 - id: caiNavigatingInterculturalConflict2025
   abstract: Although much attention has been given in recent years to improving diversity, equity, inclusion, and belonging (DEIB), small differences in communication behaviours can undermine these efforts. This chapter considers how small differences in the way people communicate can affect perceptions of others, and consequently, how intercultural conflict relates to efforts to improve DEIB. Negative responses toward other people can result from implicit attitudes toward and reactions to cultural differences in communication styles. Perceptions of escalating conflict can arise from differences in how people communicate, even when there is no conflict over substantive issues. These perceptions can attenuate efforts to include people from diverse backgrounds if they are viewed as difficult to work with. Therefore, learning to appreciate diversity in the ways people communicate is important in order to move beyond negative judgements and toward appreciating the diverse perspectives and communication styles people bring to the table.
@@ -542,8 +689,8 @@ references:
   section: Handbook on Communication and Culture
   source: www-elgaronline-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _conflict
     - _further-reading
+    - 8-Conflict
   title: Navigating intercultural conflict
   type: chapter
   URL: https://www-elgaronline-com.proxy.ub.uni-frankfurt.de/edcollchap/book/9781035321605/chapter7.xml
@@ -629,8 +776,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: Cultures, communication, and contexts of intercultural communication
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9781501500060-001/html
@@ -718,14 +865,14 @@ references:
   publisher: Routledge
   source: Taylor and Francis+NEJM
   tags:
+    - religion
+    - secularism
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
     - alternative development
     - meaning
-    - religion
     - secularisation
-    - secularism
   title: 'Beyond functionality: religion and international development'
   title-short: Beyond functionality
   type: article-journal
@@ -767,12 +914,12 @@ references:
   publisher-place: Cambridge
   source: Cambridge University Press
   tags:
-    - _further-reading
-    - 1-Introduction
-    - cosmopolitanism
-    - culture
     - dialogue
+    - 1-Introduction
+    - _further-reading
+    - culture
     - intercultural communication
+    - cosmopolitanism
     - non-essentialism
     - posthumanism
   title: What Is Culture?
@@ -844,8 +991,8 @@ references:
   source: Springer Link
   tags:
     - _further-reading
-    - _intercultural-competence
     - S-HA
+    - _intercultural-competence
   title: Verfahren und Ansätze zur Förderung interkultureller Kompetenz
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_7
@@ -889,8 +1036,8 @@ references:
   source: Springer Link
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: Werte und Moral
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_5
@@ -925,18 +1072,131 @@ references:
   source: Taylor and Francis+NEJM
   tags:
     - _further-reading
-    - _religion
-    - 4-Religion
-    - communication accommodation theory (CAT)
     - Intercultural communication
+    - tolerance
+    - 4-Religion
+    - _religion
+    - communication accommodation theory (CAT)
     - intercultural competence
     - local wisdom
     - Rejeban tradition
-    - tolerance
   title: The Role of Intercultural Competence and Local Wisdom in Building Intercultural and Inter-religious Tolerance
   type: article-journal
   URL: https://doi.org/10.1080/17475759.2019.1639535
   volume: '48'
+
+- id: emmerichImZweifelFur2024
+  accessed:
+    - year: 2026
+      month: 12
+      day: 4
+  attachments:
+    - title: Full Text PDF
+      url: https://uhra.herts.ac.uk/id/eprint/14829/1/SZ-06.08.2024_20_.pdf
+      path: /Users/nathan/app-files/Zotero/storage/7SEHHHHN/Emmerich - 2024 - Im Zweifel für die Zweiflers  Juden und Muslime können nicht miteinander Von wegen. Warum eine ARD.pdf
+      key: 7SEHHHHN
+      type: pdf
+  author:
+    - family: Emmerich
+      given: Arndt
+  chicago-bibliography: 'Emmerich, Arndt. "Im Zweifel für die Zweiflers : Juden und Muslime können nicht miteinander? Von wegen. Warum eine ARD-Serie nicht zu schön ist, um wahr zu sein." Süddeutsche Zeitung 180: 20. https://uhra.herts.ac.uk/id/eprint/14829/'
+  chicago-note-full: 'Arndt Emmerich, "Im Zweifel für die Zweiflers : Juden und Muslime können nicht miteinander? Von wegen. Warum eine ARD-Serie nicht zu schön ist, um wahr zu sein," Süddeutsche Zeitung 180, 20, https://uhra.herts.ac.uk/id/eprint/14829/'
+  chicago-note-short: Emmerich, "Im Zweifel für die Zweiflers..,"
+  citation-key: emmerichImZweifelFur2024
+  container-title: Süddeutsche Zeitung
+  container-title-short: Süddtsch. Ztg.
+  issued:
+    - year: 2024
+      month: 8
+      day: 5
+  language: en
+  license: unspecified
+  number-of-pages: '1'
+  page: '20'
+  source: uhra.herts.ac.uk
+  tags:
+    - _friendship
+  title: 'Im Zweifel für die Zweiflers : Juden und Muslime können nicht miteinander? Von wegen. Warum eine ARD-Serie nicht zu schön ist, um wahr zu sein'
+  title-short: Im Zweifel für die Zweiflers
+  type: article-journal
+  URL: https://uhra.herts.ac.uk/id/eprint/14829/
+  volume: '180'
+  zotero_language: en
+
+- id: emmerichJewishMuslimFriendshipNetworks2025
+  abstract: "Abstract\n            This article presents a little-known story of Jewish-Muslim coexistence in Germany after World War Two. Using an ethnographic case study of Frankfurt am Main’s train-station district (Bahnhofsviertel), the analysis investigates long-term and partially forgotten Jewish-Muslim narratives, relations, and neighborhood encounters, paying particular attention to the changing political, spatial, and temporal dimensions that have blurred or closed symbolic boundaries between Jews and Muslims since the late 1960s. Bringing together the scholarship on symbolic boundaries and urban diversity, the theoretical discussion contributes to a more nuanced understanding of the variegated processes of Jewish-Muslim boundary-making and un-making over time, as well as the macro- and micro-level influences which shape these negotiations and outcomes. Studying Jewish-Muslim relations at the neighborhood level by adopting a boundary-related approach brings out more clearly the tensions over groupism and fluidity in theoretical debates and removes the current exceptionalism around Jewish-Muslim themes, making them more easily compared with other boundary processes within everyday life."
+  accessed:
+    - year: 2026
+      month: 12
+      day: 4
+  attachments:
+    - title: Full Text
+      url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E4F3D528F8D59B970F691F439EE6A347/S0010417524000239a.pdf/div-class-title-jewish-muslim-friendship-networks-a-study-of-intergenerational-boundary-work-in-postwar-germany-div.pdf
+      path: /Users/nathan/app-files/Zotero/storage/SCGIJCN5/Emmerich - 2025 - Jewish-Muslim Friendship Networks A Study of Intergenerational Boundary Work in Postwar Germany.pdf
+      key: SCGIJCN5
+      type: pdf
+  author:
+    - family: Emmerich
+      given: Arndt
+  chicago-bibliography: 'Emmerich, Arndt. "Jewish-Muslim Friendship Networks: A Study of Intergenerational Boundary Work in Postwar Germany." Comparative Studies in Society and History 67, no. 1: 33–61. https://doi.org/10.1017/S0010417524000239'
+  chicago-note-full: 'Arndt Emmerich, "Jewish-Muslim Friendship Networks: A Study of Intergenerational Boundary Work in Postwar Germany," Comparative Studies in Society and History 67, no. 1, 33–61, https://doi.org/10.1017/S0010417524000239'
+  chicago-note-short: 'Emmerich, "Jewish-Muslim Friendship Networks: A Study..,"'
+  citation-key: emmerichJewishMuslimFriendshipNetworks2025
+  container-title: Comparative Studies in Society and History
+  container-title-short: Comp. Stud. Soc. Hist.
+  DOI: 10.1017/S0010417524000239
+  ISSN: 0010-4175, 1475-2999
+  issue: '1'
+  issued:
+    - year: 2025
+      month: 1
+  language: en
+  license: http://creativecommons.org/licenses/by/4.0
+  page: 33–61
+  source: DOI.org (Crossref)
+  tags:
+    - _friendship
+  title: 'Jewish-Muslim Friendship Networks: A Study of Intergenerational Boundary Work in Postwar Germany'
+  title-short: Jewish-Muslim Friendship Networks
+  type: article-journal
+  URL: https://www.cambridge.org/core/product/identifier/S0010417524000239/type/journal_article
+  volume: '67'
+  zotero_language: en
+
+- id: emmerichJudenUndMuslime2024
+  abstract: 'Interview: Arndt Emmerich researches Jewish-Muslim networks in Frankfurt''s Bahnhofsviertel district. His conclusion: Instead of conflicts, the relationship between the religions is characterized by respect.'
+  accessed:
+    - year: 2026
+      month: 12
+      day: 4
+  attachments:
+    - title: Full Text PDF
+      url: https://uhra.herts.ac.uk/id/eprint/14825/1/translation_of_FAZ_article.pdf
+      path: /Users/nathan/app-files/Zotero/storage/49EBE3L3/Emmerich - 2024 - Juden und Muslime sind keine Feinde.pdf
+      key: 49EBE3L3
+      type: pdf
+  author:
+    - family: Emmerich
+      given: Arndt
+  chicago-bibliography: Emmerich, Arndt. "Juden und Muslime sind keine Feinde." Frankfurter Allgemeine Zeitung. https://uhra.herts.ac.uk/id/eprint/14825/
+  chicago-note-full: Arndt Emmerich, "Juden und Muslime sind keine Feinde," Frankfurter Allgemeine Zeitung, https://uhra.herts.ac.uk/id/eprint/14825/
+  chicago-note-short: Emmerich, "Juden und Muslime sind keine..,"
+  citation-key: emmerichJudenUndMuslime2024
+  container-title: Frankfurter Allgemeine Zeitung
+  container-title-short: Frankf. Allg. Ztg.
+  issued:
+    - year: 2024
+      month: 4
+      day: 2
+  language: en
+  license: unspecified
+  source: uhra.herts.ac.uk
+  tags:
+    - _friendship
+  title: Juden und Muslime sind keine Feinde
+  type: article-journal
+  URL: https://uhra.herts.ac.uk/id/eprint/14825/
+  zotero_language: en
 
 - id: emmerichZusammenhaltKrisenzeitenJuedischmuslimische2026
   abstract: In zwölf Freundschaftsporträts dokumentiert die Studie Beispiele gelebten Zusammenhalts zwischen Jüdinnen, Juden und Muslim:innen in Frankfurt am Main und der Rhein-Main-Region. Die Porträts erzählen von Nachbar:innen im Frankfurter Bahnhofsviertel, von Eltern auf dem Fußballplatz, von Wissenschaftler:innen, Künstler:innen, Politiker:innen und Aktivist:innen. Gemeinsam ist ihnen die Erfahrung, dass Vertrauen dort wächst, wo Menschen sich nicht zuerst als Vertreter ihrer Religion oder Herkunft begegnen, sondern als Kolleg:innen, Vereinsmitglieder oder Nachbarinnen und Nachbarn. So können persönliche Beziehungen gesellschaftliche Polarisierung abfedern.
@@ -964,12 +1224,12 @@ references:
   publisher: Bertelsmann Stiftung
   source: DOI.org (Datacite)
   tags:
-    - _friendship
+    - Religion
     - _further-reading
     - Freundschaft
     - Gesellschaftlicher Zusammenhalt
-    - Religion
     - Solidarität
+    - _friendship
   title: 'Zusammenhalt in Krisenzeiten: Jüdisch-muslimische Freundschaften in Frankfurt am Main'
   title-short: Zusammenhalt in Krisenzeiten
   type: article-journal
@@ -1012,8 +1272,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _conflict
     - _further-reading
+    - 8-Conflict
   title: Intercultural and multicultural approaches to crisis communication
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9783110554236-026/html
@@ -1049,12 +1309,34 @@ references:
   publisher: De Gruyter
   source: DOI.org (Crossref)
   tags:
-    - _conflict
     - _reference
+    - 8-Conflict
   title: Crisis Communication
   type: book
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fdoi.org%2F10.1515%2F9783110554236
   zotero_language: en
+
+- id: FreundschaftenUeberReligioese2024
+  abstract: Kultursoziologe Arndt Emmerich forscht über das jüdisch-muslimische Zusammenleben im Bahnhofsviertel von Frankfurt - drei Jahre Arbeit.
+  accessed:
+    - year: 2026
+      month: 12
+      day: 4
+  chicago-bibliography: '"„Freundschaften über religiöse Grenzen hinweg“." . https://www.fr.de/frankfurt/juden-muslime-frankfurt-freundschaften-ueber-religioese-grenzen-hinweg-92998007.html'
+  chicago-note-full: ', "„Freundschaften über religiöse Grenzen hinweg“,", https://www.fr.de/frankfurt/juden-muslime-frankfurt-freundschaften-ueber-religioese-grenzen-hinweg-92998007.html'
+  chicago-note-short: ', "„Freundschaften über religiöse Grenzen hinweg“,"'
+  citation-key: FreundschaftenUeberReligioese2024
+  issued:
+    - year: 2024
+      month: 4
+      day: 10
+  language: de
+  tags:
+    - _friendship
+  title: „Freundschaften über religiöse Grenzen hinweg“
+  type: webpage
+  URL: https://www.fr.de/frankfurt/juden-muslime-frankfurt-freundschaften-ueber-religioese-grenzen-hinweg-92998007.html
+  zotero_language: de
 
 - id: fritzMeasuringInterculturalSensitivity2002
   abstract: As a main dimension of intercultural communication competence, intercultural sensitivity has gained increasing attention in different disciplines. In the United States, Chen and Starosta have developed an instrument, comprising 5 factors with 24 items, for measuring intercultural sensitivity. In this study, we tested Chen and Starosta’s instrument in a German sample by using confirmatory factor analysis. Overall, the results showed that the instrument holds satisfactorily. Although the results also suggested that the operationalization of the concepts in the instrument can be further improved, the instrument as a whole is a valid one through which a culture-free scale for measuring intercultural sensitivity can be developed.
@@ -1132,7 +1414,6 @@ references:
   source: DOI.org (Datacite)
   tags:
     - _further-reading
-    - 3-Inventory
     - Acculturation
     - Challenged Sense of Belonging Scale
     - CSBS
@@ -1141,6 +1422,7 @@ references:
     - Refugees
     - Scale validation
     - Sense of belonging
+    - 3-Inventory
   title: The Challenged Sense of Belonging Scale (CSBS)
   type: article-journal
   URL: https://zis.gesis.org/DoiId/zis306_exz
@@ -1175,11 +1457,11 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _development
     - _further-reading
     - Ethnopsychology
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
+    - _development
   title: Culture, context, and development
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/ebook-viewer/pdf/2mfxsu4xjv/section/lp_101#
@@ -1217,8 +1499,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _friendship
     - _further-reading
+    - _friendship
   title: Intercultural friendship and communication
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9781501500060-021/html
@@ -1244,13 +1526,13 @@ references:
   publisher-place: New York, NY
   source: Library of Congress ISBN
   tags:
-    - _reference
     - Communication
+    - Social aspects
+    - _reference
+    - S-HA
     - Group identity
     - Intercultural communication
     - Intergroup relations
-    - S-HA
-    - Social aspects
   title: The handbook of intergroup communication
   type: book
 
@@ -1280,8 +1562,8 @@ references:
   source: Google Books
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
     - Business & Economics / Development / Economic Development
     - Political Science / NGOs (Non-Governmental Organizations)
     - Social Science / Developing & Emerging Countries
@@ -1460,10 +1742,10 @@ references:
   publisher: ZIS - GESIS Leibniz Institute for the Social Sciences
   source: DOI.org (Datacite)
   tags:
-    - _further-reading
-    - 3-Inventory
-    - Einstellung
     - Religion
+    - _further-reading
+    - Einstellung
+    - 3-Inventory
   title: Einstellungen zur Religion und ihren Institutionen
   type: article-journal
   URL: http://zis.gesis.org/DoiId/zis142
@@ -1499,10 +1781,10 @@ references:
   publisher: Verlag Herder GmbH
   source: Google Books
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
     - Religion / Theology
+    - _further-reading
+    - 4-Religion
+    - _religion
   title: 'Macht im interreligiösen Dialog: Interdisziplinäre Perspektiven'
   title-short: Macht im interreligiösen Dialog
   type: book
@@ -1544,8 +1826,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyter-com.emedien.ub.uni-muenchen.de
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
     - 2-Styles
   title: Intercultural communication and the relevance of cultural specific repertoires of communicative genres
   type: chapter
@@ -1591,8 +1873,8 @@ references:
   source: EBSCOhost
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
     - Adulthood (18 yrs & older)
     - Age Differences
     - Childhood (birth-12 yrs)
@@ -1646,6 +1928,7 @@ references:
   tags:
     - _further-reading
     - 3-Inventory
+    - 8-Conflict
   title: 'The Intercultural Conflict Style Inventory: A conceptual framework and measure of intercultural conflict resolution approaches'
   title-short: The Intercultural Conflict Style Inventory
   type: article-journal
@@ -1712,8 +1995,8 @@ references:
   source: COinS
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: 'Religion in international relations: The return from exile'
   title-short: Religion in international relations
   type: book
@@ -1766,12 +2049,12 @@ references:
   publisher-place: Cambridge, United Kingdom ; New York, NY, USA
   source: Library of Congress ISBN
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
-    - Populism
     - Social aspects
+    - _further-reading
     - Social change
+    - 4-Religion
+    - _religion
+    - Populism
     - Social values
   title: 'Cultural evolution: people''s motivations are changing, and reshaping the world'
   title-short: Cultural evolution
@@ -1806,8 +2089,8 @@ references:
   source: Google Books
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
     - SOCIAL SCIENCE / General
   title: 'Human Values and Beliefs: A Cross-cultural Sourcebook : Political, Religious, Sexual, and Economic Norms in 43 Societies ; Findings from the 1990-1993 World Value Survey'
   title-short: Human Values and Beliefs
@@ -1839,8 +2122,8 @@ references:
   source: Cambridge University Press
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: 'Modernization, Cultural Change, and Democracy: The Human Development Sequence'
   title-short: Modernization, Cultural Change, and Democracy
   type: book
@@ -1872,8 +2155,8 @@ references:
   source: Oxford University Press
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: 'Religion''s Sudden Decline: What''s Causing it, and What Comes Next?'
   title-short: Religion's Sudden Decline
   type: book
@@ -1971,8 +2254,8 @@ references:
   source: COinS
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: 'Morality in everyday life: Developmental perspectives'
   title-short: Morality in everyday life
   type: book
@@ -2102,8 +2385,8 @@ references:
   publisher-place: Stuttgart
   source: Springer Link
   tags:
-    - _development
     - _further-reading
+    - _development
   title: Entwicklungszusammenarbeit
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_6
@@ -2189,8 +2472,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyter-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
     - Applied linguistics
     - international and intercultural communication
     - S-HA
@@ -2282,8 +2565,8 @@ references:
   publisher-place: Berlin, Heidelberg
   source: DOI.org (Crossref)
   tags:
-    - _friendship
     - _further-reading
+    - _friendship
   title: 'Zusammenhalt in Zeiten der Krise: Perspektiven auf „Civic Social Responsibility“ in hessischen Kommunen'
   title-short: Zusammenhalt in Zeiten der Krise
   type: chapter
@@ -2351,8 +2634,8 @@ references:
   section: Handbook on Communication and Culture
   source: www-elgaronline-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _acculturation
     - _further-reading
+    - _acculturation
   title: Understanding pluralistic societies through acculturation and intercultural communication
   type: chapter
   URL: https://www-elgaronline-com.proxy.ub.uni-frankfurt.de/edcollchap/book/9781035321605/chapter19.xml
@@ -2398,14 +2681,14 @@ references:
   publisher-place: Cambridge
   source: Cambridge University Press
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
-    - German
-    - intercultural communication
     - literature
+    - _further-reading
+    - German
     - memory
+    - 4-Religion
+    - intercultural communication
     - narrative
+    - _religion
   title: Religion and Intercultural Communication
   type: chapter
   URL: https://www-cambridge-org.proxy.ub.uni-frankfurt.de/core/books/cambridge-handbook-of-intercultural-communication/religion-and-intercultural-communication/F2CBBA2164235C2B4008C6CEDB8E5E2B
@@ -2434,17 +2717,50 @@ references:
   source: DOI.org (Datacite)
   tags:
     - _further-reading
-    - 3-Inventory
-    - Akkulturation
     - Deutschland
-    - Herkunftsland
     - Migrant
     - Migrationshintergrund
+    - Akkulturation
+    - Herkunftsland
+    - 3-Inventory
   title: Akkulturationsorientierung bei Migrantinnen und Migranten (AKOrM)
   type: article-journal
   URL: https://zis.gesis.org/DoiId/zis264
   version: '1.0'
   zotero_language: de
+
+- id: ManagementReligiousConflict
+  abstract: The Nigeria State is a product of marriage of convenience by the colonial master. It is composed of heterogeneous groups with uncompromising identity struggle at the detriment of a nation state. The elite and the political class have continued to champion the subversive treats of ethnicity, tribal and religious bigotry, thereby making it difficult to have a way out of the social and persistent armed conflicts among the various communities in Nigeria. The present mechanism of managing conflicts by the government has not yielded any changes but has rather aggravated the rate and preponderance of armed conflict in the country. This paper examined the regional perception of Nigeria on religion and the form of government intervention in conflicts. Institutional frameworks that will promote the use of other options apart from force were recommended.
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/Y2HC6PGZ/AbdulRahman - 2001 - Management of religious conflict in Nigeria The form of government intervention.pdf
+      key: Y2HC6PGZ
+      type: pdf
+  author:
+    - family: AbdulRahman
+      given: Imran
+  chicago-bibliography: 'AbdulRahman, Imran. "Management of religious conflict in Nigeria: The form of government intervention." Ife Psychologia 9, no. 3: 59–70. https://doi.org/10.10520/EJC38949'
+  chicago-note-full: 'Imran AbdulRahman, "Management of religious conflict in Nigeria: The form of government intervention," Ife Psychologia 9, no. 3, 59–70, https://doi.org/10.10520/EJC38949'
+  chicago-note-short: AbdulRahman, "Management of religious conflict in..,"
+  citation-key: ManagementReligiousConflict
+  container-title: Ife Psychologia
+  container-title-short: Ife Psychol.
+  DOI: 10.10520/EJC38949
+  issue: '3'
+  issued:
+    - year: 2001
+  language: en
+  page: 59–70
+  source: Zotero
+  tags:
+    - _further-reading
+    - 9-Peacebuilding
+  title: 'Management of religious conflict in Nigeria: The form of government intervention'
+  type: article-journal
+  URL: https://journals.co.za/doi/10.10520/EJC38949
+  volume: '9'
+  zotero_language: en
 
 - id: matsumotoHandbookCulturePsychology2001
   abstract: This book provides a state of the art review of selected areas and topics in cross-cultural psychology written by eminent figures in the field. Each chapter not only reviews the latest research in its respective area, but also goes further in integrating and synthesizing across areas. The Handbook of Culture and Psychology is a unique and timely contribution that should serve as a valuable reference and guide for beginning researchers and scholars alike.
@@ -2507,8 +2823,8 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
     - Ethnopsychology
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
@@ -2516,6 +2832,72 @@ references:
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/ebook-viewer/pdf/2mfxsu4xjv/section/lp_3#
   zotero_language: eng
+
+- id: mccainPentecostalsOthersChallenging2012
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  attachments:
+    - title: Available Version (via Google Scholar)
+      url: http://www.socialtheology.com/docs/1111_Danny_-_Pentecostals_and_Others.pdf
+      path: /Users/nathan/app-files/Zotero/storage/EYTIBKSH/McCain - 2012 - Pentecostals and others Challenging and learning from each other.pdf
+      key: EYTIBKSH
+      type: pdf
+  author:
+    - family: McCain
+      given: Danny
+  chicago-bibliography: 'McCain, Danny. "Pentecostals and others: Challenging and learning from each other." African Journal of Evangelical Theology 31: 145–69. http://www.socialtheology.com/docs/1111_Danny_-_Pentecostals_and_Others.pdf'
+  chicago-note-full: 'Danny McCain, "Pentecostals and others: Challenging and learning from each other," African Journal of Evangelical Theology 31, 145–69, http://www.socialtheology.com/docs/1111_Danny_-_Pentecostals_and_Others.pdf'
+  chicago-note-short: 'McCain, "Pentecostals and others: Challenging and..,"'
+  citation-key: mccainPentecostalsOthersChallenging2012
+  container-title: African Journal of Evangelical Theology
+  container-title-short: Afr. J. Evang. Theol.
+  issued:
+    - year: 2012
+  page: 145–69
+  source: Google Scholar
+  tags:
+    - _further-reading
+    - 9-Peacebuilding
+  title: 'Pentecostals and others: Challenging and learning from each other'
+  title-short: Pentecostals and others
+  type: article-journal
+  URL: http://www.socialtheology.com/docs/1111_Danny_-_Pentecostals_and_Others.pdf
+  volume: '31'
+
+- id: mccainWhichRoadLeads2005
+  accessed:
+    - year: 2026
+      month: 12
+      day: 3
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/FY4DQH7X/McCain - 2005 - Which Road Leads Beyond the Shari’ah Controversy A Christian Perspective on Shari’ah in Nigeria.pdf
+      key: FY4DQH7X
+      type: pdf
+  author:
+    - family: McCain
+      given: Danny
+  chicago-bibliography: 'McCain, Danny. "Which Road Leads Beyond the Shari’ah Controversy? A Christian Perspective on Shari’ah in Nigeria." Comparative Perspectives on Shari’ah in Nigeria: 7–26. https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3501064#page=50'
+  chicago-note-full: Danny McCain, "Which Road Leads Beyond the Shari’ah Controversy? A Christian Perspective on Shari’ah in Nigeria," Comparative Perspectives on Shari’ah in Nigeria, 7–26, https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3501064#page=50
+  chicago-note-short: McCain, "Which Road Leads Beyond the..,"
+  citation-key: mccainWhichRoadLeads2005
+  container-title: Comparative Perspectives on Shari’ah in Nigeria
+  container-title-short: Comp. Perspect. Shari’ah Niger.
+  issued:
+    - year: 2005
+  page: 7–26
+  publisher: Spectrum, Ibadan
+  source: Google Scholar
+  tags:
+    - _further-reading
+    - 9-Peacebuilding
+  title: Which Road Leads Beyond the Shari’ah Controversy? A Christian Perspective on Shari’ah in Nigeria
+  title-short: Which Road Leads Beyond the Shari’ah Controversy?
+  type: article-journal
+  URL: https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3501064#page=50
 
 - id: melnikClassificationTypesInterreligious2020
   abstract: 'The existing classifications of types of interreligious dialogue have significant limitations and shortcomings and do not allow us to describe this extremely complex, multi- faceted phenomenon in a systematic and complete way. This paper represents original classification of interreligious dialogue, which overcomes the disadvantages of current research approaches in this area. On the basis of the «intention» criterion, i.e. the motivation that encourages followers of different religions to come into contact with each other, four types of interreligious dialogue are distinguished: polemical, cognitive, peacemaking and partnership. These types of dialogue are lined up respectively around the following questions: Who is right?, Who are you?, How can we live together peacefully? and What can we do to improve the world?. In each of the four types of interreligious dialogue using the criteria goal (i.e. tasks headed towards by the participants in the dialogue); principles i.e. the starting points, which determine the interaction), and form (i.e. participants in the dialogue) various sorts of them are identified and described. For example, the following sorts of cognitive dialogue are considered: theological, spiritual, human (Buberian), truth-seeking dialogue, theology of religions, theology of interreligious dialogue, comparative theology. According to the author, the presented classification allows for the first time to describe different types of interreligious dialogue in a complex, systematic and interrelated way.'
@@ -2544,8 +2926,8 @@ references:
   source: DOI.org (Crossref)
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: Classification of Types of Interreligious Dialogue
   type: article-journal
   URL: https://www.elibrary.ru/item.asp?id=43767473
@@ -2574,8 +2956,8 @@ references:
   source: Google Scholar
   tags:
     - _further-reading
-    - _individualism-collectivism
     - 2-Styles
+    - _individualism-collectivism
   title: Individualism-collectivism and saving face
   type: chapter
 
@@ -2612,8 +2994,8 @@ references:
   source: DOI.org (Crossref)
   tags:
     - _further-reading
-    - _individualism-collectivism
     - 2-Styles
+    - _individualism-collectivism
   title: 'The relationship between individualism / collectivism: Consultation and harmony needs'
   type: article-journal
   URL: https://doi.org/10.36923/jicc.v15i3.704
@@ -2626,9 +3008,9 @@ references:
       month: 2
       day: 4
   attachments:
-    - title: Meurs_Spencer-Oatey_2008_Multidisciplinary perspectives on intercultural conflict.pdf
+    - title: PDF
       url: http://www.degruyter.com/document/doi/10.1515/9783110198584.1.99/pdf
-      path: /Users/nathan/app-files/Zotero/storage/ZMBIHZAC/Meurs_Spencer-Oatey_2008_Multidisciplinary perspectives on intercultural conflict.pdf
+      path: /Users/nathan/app-files/Zotero/storage/ZMBIHZAC/Meurs and Spencer-Oatey - 2008 - Multidisciplinary perspectives on intercultural conflict the ‘Bermuda Triangle’ of conflict, cultur.pdf
       key: ZMBIHZAC
       type: pdf
   author:
@@ -2657,10 +3039,10 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyter-com.emedien.ub.uni-muenchen.de
   tags:
-    - _conflict
-    - _further-reading
-    - _individualism-collectivism
+    - _required
     - 2-Styles
+    - _individualism-collectivism
+    - 8-Conflict
   title: 'Multidisciplinary perspectives on intercultural conflict: the ‘Bermuda Triangle’ of conflict, culture and communication'
   title-short: 6. Multidisciplinary perspectives on intercultural conflict
   type: chapter
@@ -2702,11 +3084,11 @@ references:
   source: EBSCOhost
   tags:
     - _further-reading
-    - _religion
-    - 4-Religion
     - Ethnopsychology
+    - 4-Religion
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
+    - _religion
   title: Culture and moral development
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/ebook-viewer/pdf/2mfxsu4xjv/section/lp_151#
@@ -2738,8 +3120,8 @@ references:
   source: COinS
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: 'Development in the context of everyday family relationships: Culture, interpersonal morality, and adaptation'
   type: chapter
   URL: https://ubffm.hds.hebis.de/Record/HEB048915661
@@ -2770,13 +3152,13 @@ references:
   publisher: Routledge
   source: Taylor and Francis+NEJM
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
     - grassroots empowerment
     - human dignity
     - interfaith cooperation
     - interfaith dialogue
+    - _further-reading
+    - 4-Religion
+    - _religion
   title: 'Interfaith Dialogue at the Grassroots Level: A Case Study of an Interfaith Empowerment Program in East Java, Indonesia'
   title-short: Interfaith Dialogue at the Grassroots Level
   type: article-journal
@@ -2815,8 +3197,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _ethnocentrism
     - _further-reading
+    - _ethnocentrism
   title: Ethnocentrism and intercultural communication
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9781501500060-015/html
@@ -2859,8 +3241,8 @@ references:
   publisher-place: Stuttgart
   source: Springer Link
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: Kommunikation
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_2
@@ -2944,14 +3326,14 @@ references:
   publisher: Routledge
   source: Taylor and Francis+NEJM
   tags:
-    - _further-reading
-    - _religion
-    - 4-Religion
     - Interfaith dialogue
     - participation
     - policy
     - questions
     - representation
+    - _further-reading
+    - 4-Religion
+    - _religion
   title: 'Interfaith dialogue: seven key questions for theory, policy and practice'
   title-short: Interfaith dialogue
   type: article-journal
@@ -2964,6 +3346,12 @@ references:
     - year: 2026
       month: 10
       day: 28
+  attachments:
+    - title: PDF
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/PZPWFRG8/Parker Gumucio - 2008 - Interculturality, Conflicts and Religion Theoretical Perspectives.pdf
+      key: PZPWFRG8
+      type: pdf
   author:
     - family: Parker Gumucio
       given: Cristián
@@ -2984,10 +3372,10 @@ references:
   page: 316–329
   source: DOI.org (Crossref)
   tags:
-    - _conflict
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
+    - 8-Conflict
   title: 'Interculturality, Conflicts and Religion: Theoretical Perspectives'
   title-short: Interculturality, Conflicts and Religion
   type: article-journal
@@ -3033,8 +3421,8 @@ references:
   source: Springer Link
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: Religion
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_5
@@ -3110,8 +3498,8 @@ references:
   source: Zotero
   tags:
     - _further-reading
-    - _intercultural-competence
     - S-HA
+    - _intercultural-competence
   title: Interkulturelle Kompetenz—Zustand und Zukunft eines umstrittenen Konzepts
   type: article-journal
   URL: http://stefanie-rathje.de/wp-content/uploads/2014/08/Rathje_Interkulturelle-Kompetenz_2006.pdf
@@ -3140,8 +3528,8 @@ references:
   source: www.tandfonline.com
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: Is religion a force for good? Reformulating the discourse on religion and international development
   title-short: Is religion a force for good?
   type: article-journal
@@ -3241,9 +3629,9 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyter-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _development
     - _further-reading
     - S-HA
+    - _development
   title: Intercultural communication in healthcare settings
   type: chapter
   URL: https://www-degruyter-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9783110198584.3.243/html
@@ -3344,8 +3732,8 @@ references:
   section: Handbook on Communication and Culture
   source: www-elgaronline-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: 'The theoretical landscape of intercultural communication: part I'
   title-short: The theoretical landscape of intercultural communication
   type: chapter
@@ -3383,8 +3771,8 @@ references:
   section: Handbook on Communication and Culture
   source: www-elgaronline-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: 'The theoretical landscape of intercultural communication: part II'
   title-short: The theoretical landscape of intercultural communication
   type: chapter
@@ -3432,8 +3820,8 @@ references:
   publisher-place: Stuttgart
   source: Springer Link
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: Einleitung
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_1
@@ -3515,8 +3903,8 @@ references:
   publisher-place: Stuttgart
   source: Springer Link
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: Kultur
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_2
@@ -3558,11 +3946,11 @@ references:
   publisher-place: Cambridge
   source: Cambridge University Press
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
     - diversity
-    - interaction
     - intercultural communication
+    - interaction
     - mediation
     - multilingualism
   title: What Is Intercultural Communication?
@@ -3700,11 +4088,11 @@ references:
   publisher: ZIS - GESIS Leibniz Institute for the Social Sciences
   source: DOI.org (Datacite)
   tags:
-    - _further-reading
     - _required
-    - 3-Inventory
+    - _further-reading
     - intercultural factors
     - social competence
+    - 3-Inventory
   title: Short Form Cultural Intelligence Scale (SFCQ)
   type: article-journal
   URL: https://next.hessenbox.de/index.php/f/810943841
@@ -3736,8 +4124,8 @@ references:
   source: DOI.org (Crossref)
   tags:
     - _further-reading
-    - _individualism-collectivism
     - 2-Styles
+    - _individualism-collectivism
   title: Applying Dimensional Values in Understanding Intercultural Communication
   type: article-journal
   URL: https://www-tandfonline-com.proxy.ub.uni-frankfurt.de/doi/full/10.1080/03637751003790428
@@ -3782,13 +4170,13 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _further-reading
-    - _individualism-collectivism
     - _required
-    - 2-Styles
+    - _further-reading
     - Ethnopsychology
+    - 2-Styles
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
+    - _individualism-collectivism
   title: 'Individualism and collectivism: Past, present, and future'
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/ebook-viewer/pdf/2mfxsu4xjv/section/lp_35#
@@ -3822,8 +4210,8 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
     - Ethnopsychology
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
@@ -3909,11 +4297,11 @@ references:
   source: DOI.org (Datacite)
   tags:
     - _further-reading
-    - 3-Inventory
     - cross-culturality
     - culture
     - customs
     - interculturality
+    - 3-Inventory
   title: Cross-Cultural Loss Scale (CCLS)
   type: article-journal
   URL: https://zis.gesis.org/DoiId/zis262
@@ -3994,12 +4382,12 @@ references:
   publisher-place: New York
   source: EBSCOhost
   tags:
-    - _acculturation
     - _further-reading
-    - _intercultural-competence
     - Ethnopsychology
     - Personality and culture
     - PSYCHOLOGY / Cultural Psychology
+    - _acculturation
+    - _intercultural-competence
   title: The A, B, Cs of acculturation
   type: chapter
   URL: https://research-ebsco-com.proxy.ub.uni-frankfurt.de/c/bjlvpg/ebook-viewer/pdf/2mfxsu4xjv/section/lp_411#
@@ -4042,8 +4430,8 @@ references:
   publisher-place: Stuttgart
   source: Springer Link
   tags:
-    - _acculturation
     - _further-reading
+    - _acculturation
   title: Akkulturation und interkulturelles Lernen
   type: chapter
   URL: https://link-springer-com.proxy.ub.uni-frankfurt.de/chapter/10.1007/978-3-476-05019-9_5
@@ -4085,9 +4473,9 @@ references:
   publisher-place: Cambridge
   source: Cambridge University Press
   tags:
-    - _religion
     - _required
     - 4-Religion
+    - _religion
   title: Value Change and the Persistence of Cultural Traditions
   type: chapter
   URL: http://proxy.ub.uni-frankfurt.de/login?qurl=https%3A%2F%2Fdoi.org%2F10.1017%2FCBO9780511790881.005
@@ -4170,8 +4558,8 @@ references:
   citation-key: WVSDatabase
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: WVS Database
   type: webpage
   URL: https://www.worldvaluessurvey.org/WVSContents.jsp
@@ -4187,8 +4575,8 @@ references:
   citation-key: WVSDatabasea
   tags:
     - _further-reading
-    - _religion
     - 4-Religion
+    - _religion
   title: WVS Database
   type: webpage
   URL: https://www.worldvaluessurvey.org/WVSContents.jsp
@@ -4227,8 +4615,8 @@ references:
   publisher: Mouton de Gruyter
   source: DOI.org (Crossref)
   tags:
-    - _further-reading
     - 1-Introduction
+    - _further-reading
   title: A cognitive pragmatic perspective on communication and culture
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9783110198584.1.31/html

@@ -1,0 +1,116 @@
+{%- comment -%}
+  RSS 2.0 podcast feed body (iTunes + Podcasting 2.0 namespaces).
+
+  Usage, in a page with an explicit permalink (feeds/podcast-<slug>.xml):
+      {% include podcast-feed.xml course="26rw" %}
+  One feed per course; it publishes every document of the
+  podcasts_<slug> collection that has audio.
+
+  Channel metadata comes from _data/course_<slug>/settings.yml →
+  podcast: {title, description, author, cover_image, category, subcategory,
+  explicit, link}. Item metadata comes from each episode's front matter
+  (title, episode, date, description, short_description, audio|mp3, size,
+  duration, image, tags, author).
+{%- endcomment -%}
+{%- assign f_slug = include.course -%}
+{%- assign f_key = "course_" | append: f_slug -%}
+{%- assign f_settings = site.data[f_key].settings -%}
+{%- assign f_meta = f_settings.podcast -%}
+{%- assign f_coll = "podcasts_" | append: f_slug -%}
+{%- assign f_eps = site[f_coll] | sort: "episode" -%}
+{%- assign f_index = "/" | append: f_slug | append: "/podcast/" -%}
+{%- assign f_url = "/" | append: f_slug | append: "/podcast.xml" | absolute_url -%}
+{%- assign f_title = f_meta.title | default: f_settings.title | default: site.title -%}
+{%- assign f_desc = f_meta.description | default: f_settings.description | default: site.description -%}
+{%- assign f_cover = f_meta.cover_image | default: f_settings.cover_image -%}
+{%- assign f_lang = f_settings.language | default: "en" -%}
+{%- assign f_author = f_meta.author | default: site.author -%}
+{%- assign f_category = f_meta.category | default: "Education" -%}
+{%- assign f_copyright = f_meta.copyright | default: f_author -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>{{ f_title | xml_escape }}</title>
+    <link>{{ f_index | absolute_url }}</link>
+    <description>{{ f_desc | xml_escape }}</description>
+    <language>{{ f_lang }}</language>
+    <copyright>© {{ "now" | date: "%Y" }} {{ f_copyright | xml_escape }}</copyright>
+    <generator>Jekyll v{{ jekyll.version }}</generator>
+    <atom:link href="{{ f_url }}" rel="self" type="application/rss+xml"/>
+    <itunes:author>{{ f_author | xml_escape }}</itunes:author>
+    <itunes:summary>{{ f_desc | xml_escape }}</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>{% if f_meta.explicit %}true{% else %}false{% endif %}</itunes:explicit>
+    <itunes:block>no</itunes:block>
+    {%- if f_cover %}
+    <itunes:image href="{{ '/assets/img/' | append: f_cover | absolute_url }}"/>
+    <image>
+      <url>{{ '/assets/img/' | append: f_cover | absolute_url }}</url>
+      <title>{{ f_title | xml_escape }}</title>
+      <link>{{ f_index | absolute_url }}</link>
+    </image>
+    {%- endif %}
+    <itunes:category text="{{ f_category | xml_escape }}">
+      {%- if f_meta.subcategory %}
+      <itunes:category text="{{ f_meta.subcategory | xml_escape }}"/>
+      {%- endif %}
+    </itunes:category>
+    {%- if f_meta.owner_name or f_meta.owner_email %}
+    <itunes:owner>
+      <itunes:name>{{ f_meta.owner_name | default: f_author | xml_escape }}</itunes:name>
+      {%- if f_meta.owner_email %}
+      <itunes:email>{{ f_meta.owner_email | xml_escape }}</itunes:email>
+      {%- endif %}
+    </itunes:owner>
+    {%- endif %}
+    {%- for ep in f_eps %}
+    {%- assign ep_audio = ep.audio | default: ep.mp3 -%}
+    {%- if ep_audio and ep_audio != "" %}
+    {%- if ep_audio contains "://" -%}
+      {%- assign ep_src = ep_audio -%}
+    {%- else -%}
+      {%- assign ep_src = "/assets/audio/" | append: ep_audio | absolute_url -%}
+    {%- endif -%}
+    {%- assign ep_ext = ep_audio | split: "?" | first | split: "." | last -%}
+    {%- case ep_ext -%}
+      {%- when "mp3" -%}{%- assign ep_type = "audio/mpeg" -%}
+      {%- when "m4a" -%}{%- assign ep_type = "audio/mp4" -%}
+      {%- when "aac" -%}{%- assign ep_type = "audio/aac" -%}
+      {%- when "ogg" -%}{%- assign ep_type = "audio/ogg" -%}
+      {%- when "wav" -%}{%- assign ep_type = "audio/wav" -%}
+      {%- else -%}{%- assign ep_type = "audio/mpeg" -%}
+    {%- endcase %}
+    <item>
+      <title>{{ ep.title | xml_escape }}</title>
+      <link>{{ ep.url | absolute_url }}</link>
+      <guid isPermaLink="true">{{ ep.url | absolute_url }}</guid>
+      <pubDate>{{ ep.date | date_to_rfc822 }}</pubDate>
+      <author>{{ ep.author | default: f_author | xml_escape }}</author>
+      <description>{{ ep.description | default: ep.short_description | xml_escape }}</description>
+      <enclosure url="{{ ep_src | xml_escape }}" length="{{ ep.size | default: 0 }}" type="{{ ep_type }}"/>
+      {%- if ep.duration %}
+      <itunes:duration>{{ ep.duration }}</itunes:duration>
+      {%- endif %}
+      {%- if ep.episode %}
+      <itunes:episode>{{ ep.episode }}</itunes:episode>
+      <podcast:episode>{{ ep.episode }}</podcast:episode>
+      {%- endif %}
+      <itunes:explicit>{% if ep.explicit %}true{% else %}false{% endif %}</itunes:explicit>
+      {%- if ep.image %}
+      <itunes:image href="{{ '/assets/img/' | append: ep.image | absolute_url }}"/>
+      {%- endif %}
+      {%- for tag in ep.tags %}
+      <category>{{ tag | xml_escape }}</category>
+      {%- endfor %}
+      {%- assign ep_body = ep.content | strip -%}
+      {%- if ep_body != "" %}
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/">{{ ep_body | strip_html | xml_escape }}</content:encoded>
+      {%- endif %}
+    </item>
+    {%- endif %}
+    {%- endfor %}
+  </channel>
+</rss>

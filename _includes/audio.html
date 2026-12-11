@@ -1,9 +1,25 @@
-{% assign mp3 = include.mp3 | default: page.mp3 %}
-<div>
-    <audio controls>
-      <source src="{{mp3}}" type="audio/mpeg">
+{%- comment -%}
+  Inline audio player for podcast episodes.
 
-      Your browser does not support the audio element, but you can try clicking on or saving this file: <a href="{{mp3}}">{{ mp3 }}</a>.
+  Usage:  {% include audio.html audio=page.audio %}
+          {% include audio.html %}                 (falls back to page.audio / page.mp3)
 
-    </audio>
+  `audio` (or the legacy `mp3`) is either
+    - an absolute URL  (https://example.org/episode.m4a) — used verbatim, or
+    - a bare filename  (objects-de.m4a) — resolved to /assets/audio/ (Git LFS).
+  An empty value renders nothing at all (an episode without audio yet).
+{%- endcomment -%}
+{%- assign a = include.audio | default: include.mp3 | default: page.audio | default: page.mp3 -%}
+{%- if a and a != "" -%}
+  {%- if a contains "://" -%}
+    {%- assign audio_src = a -%}
+  {%- else -%}
+    {%- assign audio_src = a | prepend: "/assets/audio/" | relative_url -%}
+  {%- endif -%}
+<div class="podcast-audio">
+  <audio controls preload="none" src="{{ audio_src | escape }}">
+    Your browser does not support the audio element.
+    <a href="{{ audio_src | escape }}">Download {{ a | escape }}</a>
+  </audio>
 </div>
+{%- endif -%}

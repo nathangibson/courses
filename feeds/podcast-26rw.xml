@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /26rw/podcast.xml
+sitemap: false
+---
+{%- comment -%}
+  Class podcast feed → /26rw/podcast.xml
+  Episodes: _podcasts_26rw/<N>.md
+  Channel metadata: _data/course_26rw/settings.yml → podcast:
+{%- endcomment -%}
+{% include podcast-feed.xml course="26rw" %}

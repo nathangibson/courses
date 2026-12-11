@@ -1,0 +1,71 @@
+{%- comment -%}
+  Course podcast page: subscribe block + episode list.
+
+  Usage (in a course page, e.g. _course_26rw/podcast.md):
+      {% include podcast-episodes.html %}
+  The course is derived from the page's collection (course_26rw → podcasts_26rw);
+  pass course="26rw" explicitly when the including page is not in a course
+  collection.
+
+  Data: _data/course_<slug>/settings.yml → podcast: {title, description, author,
+  cover_image, category, subcategory, explicit}. Episodes: _podcasts_<slug>/<N>.md.
+{%- endcomment -%}
+{%- include course-data.html -%}
+{%- assign p_slug = include.course | default: course_slug -%}
+{%- assign p_key = "course_" | append: p_slug -%}
+{%- assign p_settings = site.data[p_key].settings -%}
+{%- assign p_meta = p_settings.podcast -%}
+{%- assign p_coll = "podcasts_" | append: p_slug -%}
+{%- assign p_eps = site[p_coll] | sort: "episode" -%}
+{%- assign p_lang = p_settings.language | default: "en" -%}
+{%- assign p_feed = "/" | append: p_slug | append: "/podcast.xml" | absolute_url -%}
+{%- if p_lang == "de" -%}
+  {%- assign p_episode_word = "Folge" -%}
+  {%- assign p_subscribe_intro = "Diesen Podcast abonnieren: In der Podcast-App „Podcast per URL hinzufügen“ wählen und diese Adresse einfügen." -%}
+  {%- assign p_empty = "Noch keine Folgen veröffentlicht." -%}
+{%- else -%}
+  {%- assign p_episode_word = "Episode" -%}
+  {%- assign p_subscribe_intro = "Subscribe to this podcast: in your podcast app choose “Add podcast by URL” and paste this address." -%}
+  {%- assign p_empty = "No episodes published yet." -%}
+{%- endif -%}
+
+<div class="post-content">
+  <h1>{{ page.title | default: "Podcast" }}</h1>
+
+  {%- if p_meta.description %}
+  <p>{{ p_meta.description }}</p>
+  {%- elsif p_settings.description %}
+  <p>{{ p_settings.description }}</p>
+  {%- endif %}
+
+  <div class="podcast-subscribe">
+    <p>{{ p_subscribe_intro }}</p>
+    <p><code class="podcast-feed-url">{{ p_feed }}</code></p>
+    <p><a href="{{ p_feed | escape }}" type="application/rss+xml" rel="alternate">RSS / XML-Feed</a></p>
+  </div>
+
+  {%- if p_eps and p_eps.size > 0 %}
+  <section class="podcast-episodes">
+    {%- for ep in p_eps %}
+    <article class="podcast-episode">
+      <h2>
+        <a href="{{ ep.url | relative_url }}">{% if ep.episode %}{{ p_episode_word }} {{ ep.episode }}: {% endif %}{{ ep.title }}</a>
+      </h2>
+      <p class="podcast-episode-meta">
+        {%- if ep.date %}{{ ep.date | date: "%d.%m.%Y" }}{% endif -%}
+        {%- if ep.duration %} · {{ ep.duration }}{% endif -%}
+      </p>
+      {%- if ep.short_description %}
+      <p>{{ ep.short_description }}</p>
+      {%- endif %}
+      {%- if ep.image %}
+      {% include featured-image.html image=ep.image %}
+      {%- endif %}
+      {% include audio.html audio=ep.audio mp3=ep.mp3 %}
+    </article>
+    {%- endfor %}
+  </section>
+  {%- else %}
+  <p class="podcast-empty">{{ p_empty }}</p>
+  {%- endif %}
+</div>

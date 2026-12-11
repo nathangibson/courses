@@ -1303,16 +1303,19 @@ bourdieu-swartz-2010:
 balcony-city-spain:
   description: Alicante, Spain
   creator: Olga Ozik (https://pixabay.com/users/olgaozik-11540328/)
+  date: '2019-02-24'
   source_url: https://pixabay.com/photos/spain-alicante-sea-girl-city-4016717/
   rights: Pixabay License (https://pixabay.com/service/license-summary/)
 dubai-waterfront:
   description: Dubai waterfront promenade
   creator: Olga Ozik (https://pixabay.com/users/olgaozik-11540328/)
+  date: '2019-03-10'
   source_url: https://pixabay.com/photos/downtown-dubai-uae-tourism-city-4045036/
   rights: Pixabay License (https://pixabay.com/service/license-summary/)
 teacher-students-indonesia:
   description: Teacher and students, Indonesia
   creator: SyauqiFillah (https://pixabay.com/users/syauqifillah-19524098/)
+  date: '2020-12-16'
   source_url: https://pixabay.com/photos/studying-teacher-students-sunset-5831644/
   rights: Pixabay License (https://pixabay.com/service/license-summary/)
 kids-in-pipe:
@@ -1323,10 +1326,363 @@ kids-in-pipe:
 aie-intercultural-competence:
   description: A model of intercultural competence
   creator: Council of Europe
+  date: '2009'
   source_url: 'Autobiography of Intercultural Encounters: Notes for facilitators,
     5 (https://rm.coe.int/notes-for-facilitators-autobiography-of-intercultural-encounters/168089eb83)'
 intercultural-sensitivity-factor-analysis:
   description: Confirmatory factor analysis of the Intercultural Sensitivity Scale
+  date: '2002'
   source_url: 'Fritz, Wolfgang, Antje Möllenberg, and Guo-Ming Chen. “Measuring Intercultural
     Sensitivity in Different Cultural Contexts.” Intercultural Communication Studies
     11, no. 2 (2002): 169 (Figure 1). https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1019&context=com_facpubs..'
+community-meeting:
+  description: 'Community reconciliation meeting: villagers and a mediator in discussion
+    (Wikimedia Commons)'
+  creator: Aernout Zevenbergen / Pact (via USAID in Africa, Flickr)
+  date: '2012-12-31T15:20:00'
+  source_url: https://commons.wikimedia.org/wiki/File:Community_reconciliation_meeting_(8331341626).png
+  rights: Public domain (work of USAID, PD-USGov)
+cultural-intelligence:
+  description: 'Figure from Thomas, Liao, Aycan et al., “Cultural Intelligence: A
+    Theory-Based, Short Form Measure”, Journal of International Business Studies 46,
+    no. 9 (2015): 1099–1118'
+  creator: David C. Thomas, Yuan Liao, Zeynep Aycan, et al.
+  date: '2015'
+  source_url: https://www.jstor.org/stable/1eebd6e8-2dce-33e8-8de2-b7f083fd51d2?seq=1
+  rights: "© 2015 Academy of International Business (Springer). Reproduced for classroom
+    use."
+entwicklungszusammenarbeit-logo:
+  description: Banner with the logo of German-Turkish development cooperation, photographed
+    in an educational institution in Bursa (Wikimedia Commons)
+  creator: Philrock (Wikimedia Commons)
+  date: '2023-09-15'
+  source_url: https://commons.wikimedia.org/wiki/File:Logo_der_deutsch_t%C3%BCrkischen_Entwicklungszusammenarbeit.jpg
+  rights: CC BY-SA 4.0
+recap:
+  description: 'Recap symbol: circular arrow pointing left with motion lines in a
+    rectangular frame (HD@DH.nrw, Wikimedia Commons)'
+  creator: HD@DH.nrw | Michelle Dahlmanns (Wikimedia Commons)
+  date: '2023-10-16'
+  source_url: https://commons.wikimedia.org/wiki/File:HD@DH.nrw_Wiederholung_2.svg
+  rights: CC BY-SA 4.0
+triandis-2001:
+  description: 'Figure from Triandis, “Individualism-Collectivism and Personality”,
+    Journal of Personality 69, no. 6 (2001): 907–924'
+  creator: Harry C. Triandis
+  date: 2001-12
+  source_url: https://doi.org/10.1111/1467-6494.696169
+  rights: "© 2001 Wiley Periodicals, Inc. Reproduced for classroom use."
+comm-abu-nimer-model:
+  description: 'Abb. 2: Training for Interreligious Peacebuilding (PB) – Modell des
+    Trainingsablaufs. Aus: Mohammed Abu-Nimer, Conflict Resolution, Culture, and Religion:
+    Toward a Training Model of Interreligious Peacebuilding, Journal of Peace Research
+    38/6 (2001), 685–704, hier S. 691.'
+  rights: "© 2001 Sage Publications – Reproduktion als Zitat in der Lehre (§ 51 UrhG),
+    nur kursintern"
+comm-conflict-terms-table:
+  description: 'Tabelle 1: Terminologie der fünf Konfliktmanagement-Orientierungen.
+    Abbildung aus: van Meurs / Spencer-Oatey 2008, S. 102.'
+  rights: "© 2008 De Gruyter Mouton – Reproduktion als Zitat in der Lehre (§ 51 UrhG),
+    nur kursintern"
+comm-thomas-grid:
+  description: 'Thomas’ ,grid‘-Framework der Konfliktmanagement-Orientierungen (nach
+    Thomas 1976: 900). Abbildung aus: Nathalie van Meurs / Helen Spencer-Oatey, Multidisciplinary
+    perspectives on intercultural conflict, in: Handbook of Intercultural Communication
+    (Berlin: De Gruyter Mouton 2008), 99–122, hier S. 101.'
+  rights: "© 2008 De Gruyter Mouton – Reproduktion als Zitat in der Lehre (§ 51 UrhG),
+    nur kursintern"
+comm-ting-toomey-table:
+  description: 'Tabelle 2: Cultural Values, Self-Construals and the Conflict Process
+    (nach Ting-Toomey 1999: 211–212). Abbildung aus: van Meurs / Spencer-Oatey 2008,
+    S. 108.'
+  rights: "© 2008 De Gruyter Mouton – Reproduktion als Zitat in der Lehre (§ 51 UrhG),
+    nur kursintern"
+durkheim:
+  description: Émile Durkheim (1858–1917). Unknown author / Wikimedia Commons, Public
+    domain.
+  creator: Unknown author
+  identifier: 'Wikimedia Commons: durkheim'
+  source_url: https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg
+  rights: Public domain
+koreatown-la:
+  description: Koreanisches Restaurant in Koreatown, Los Angeles – Anschauung zu Baileys
+    (1997/2000) service encounters zwischen koreanischen Ladenbesitzern und afroamerikanischen
+    Kund*innen. InSapphoWeTrust from Los Angeles, California, USA / Wikimedia Commons,
+    CC BY-SA 2.0.
+  creator: InSapphoWeTrust from Los Angeles, California, USA
+  identifier: 'Wikimedia Commons: koreatown-la'
+  source_url: https://commons.wikimedia.org/wiki/File:Gahm_Mi_Oak_%EA%B0%90%EB%AF%B8%EC%98%A5_(6451317321).jpg
+  rights: CC BY-SA 2.0
+lev-bat:
+  description: 'Ägyptischer Flughund (Rousettus aegyptiacus) – Lev 11,19: ''Fledermaus''.
+    Natasha Haggard / Wikimedia Commons, CC BY 4.0.'
+  creator: Natasha Haggard
+  identifier: 'Wikimedia Commons: lev-bat'
+  source_url: https://commons.wikimedia.org/wiki/File:Rousettus_aegyptiacus_in_Israel_55707974.jpg
+  rights: CC BY 4.0
+lev-camel:
+  description: 'Dromedar (Camelus dromedarius) – Lev 11,4: wiederkäuend, aber ohne
+    gespaltene Klauen. Clément Bardot / Wikimedia Commons, CC BY-SA 4.0.'
+  creator: Clément Bardot
+  identifier: 'Wikimedia Commons: lev-camel'
+  source_url: https://commons.wikimedia.org/wiki/File:Dromedary_in_Thar_desert.jpg
+  rights: CC BY-SA 4.0
+lev-eagle:
+  description: 'Steinadler (Aquila chrysaetos) – Lev 11,13: unter den unreinen Vögeln.
+    Joselodos / Wikimedia Commons, CC0.'
+  creator: Joselodos
+  identifier: 'Wikimedia Commons: lev-eagle'
+  source_url: https://commons.wikimedia.org/wiki/File:Portrait_of_a_golden_eagle.jpg
+  rights: CC0
+lev-hyrax:
+  description: Klippschliefer (Procavia capensis) – in Lev 11,5 als 'Schafan' genannt.
+    Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0.
+  creator: Charles J. Sharp
+  identifier: 'Wikimedia Commons: lev-hyrax'
+  source_url: https://commons.wikimedia.org/wiki/File:Rock_hyrax_(Procavia_capensis).jpg
+  rights: CC BY-SA 4.0
+lev-pig:
+  description: 'Hausschwein (Sus scrofa domesticus) – Lev 11,7: gespaltene Klauen,
+    aber kein Wiederkäuer. Basile Morin / Wikimedia Commons, CC BY-SA 4.0.'
+  creator: Basile Morin
+  identifier: 'Wikimedia Commons: lev-pig'
+  source_url: https://commons.wikimedia.org/wiki/File:Domesticated_farm_pig_lying_in_the_mud_head_covered_in_dry_earth_under_the_sun_in_Don_Det_Laos.jpg
+  rights: CC BY-SA 4.0
+qumran-leviticus:
+  description: '11QpaleoLev: paläo-hebräisches Leviticus-Fragment aus Qumran-Höhle
+    11. Shai Halevi on behalf of the Israel Antiquities Authority / Wikimedia Commons,
+    CC BY-SA 4.0.'
+  creator: Shai Halevi on behalf of the Israel Antiquities Authority
+  identifier: 'Wikimedia Commons: qumran-leviticus'
+  source_url: https://commons.wikimedia.org/wiki/File:11QpaleoLev_-_Qumran_Cave_11.jpg
+  rights: CC BY-SA 4.0
+sino-german-meeting:
+  description: Deutsch-chinesisches Wirtschaftstreffen – Anschauung zu Günthner (2000).
+    Richter Frank-Jurgen / Wikimedia Commons, CC BY-SA 2.0.
+  creator: Richter Frank-Jurgen
+  identifier: 'Wikimedia Commons: sino-german-meeting'
+  source_url: https://commons.wikimedia.org/wiki/File:Guo_Wei,_CEO,_Digital_China,_in_discussion_with_Carlo_Lamprecht,_President_of_the_Geneva_State_Council_and_Frank-J%C3%BCrgen_Richter,_at_the_2005_Global_China_Business_Meeting_-_Flickr_-_Horasis.jpg
+  rights: CC BY-SA 2.0
+talk-show-studio:
+  description: Studio eines TV-Talkshows – Vergleichsfolie zu Hondas (2002) japanischen
+    public affairs talk shows. Tertiary7 / Wikimedia Commons, CC BY-SA 3.0.
+  creator: Tertiary7
+  identifier: 'Wikimedia Commons: talk-show-studio'
+  source_url: https://commons.wikimedia.org/wiki/File:Conan_Set_Panorama_Stage_15.jpg
+  rights: CC BY-SA 3.0
+lev-sheep:
+  description: Schafherde bei Adullam (Judäische Berge) – in Lev 11 / Dtn 14 als reines
+    Herdentier (Wiederkäuer mit gespaltenen Klauen) der Gegenkategorie zugeordnet.
+    Davidbena / Wikimedia Commons, CC BY-SA 4.0.
+  creator: Davidbena
+  source_url: https://commons.wikimedia.org/wiki/File:Grazing_sheep_near_Adullam.jpg
+  rights: CC BY-SA 4.0
+lev-unreine-tiere:
+  description: 'Sechs Tiere aus Lev 11 / Dtn 14, lesend ab oben links: Klippschliefer
+    (Procavia capensis; Charles J. Sharp, CC BY-SA 4.0), Dromedar (Camelus dromedarius;
+    Clément Bardot, CC BY-SA 4.0), Hausschwein (Sus scrofa domesticus; Basile Morin,
+    CC BY-SA 4.0), Steinadler (Aquila chrysaetos; Joselodos, CC0), Ägyptischer Flughund
+    (Rousettus aegyptiacus; Natasha Haggard, CC BY 4.0) und Schafherde bei Adullam
+    (Davidbena, CC BY-SA 4.0) – die ersten fünf unrein, das Schaf als reines Herdentier.
+    Alle via Wikimedia Commons.'
+  source_url: https://commons.wikimedia.org/ (Einzeldateien siehe Beschreibung)
+  rights: 'Kollage aus sechs Einzelbildern: CC BY-SA 4.0 (Sharp, Bardot, Morin, Davidbena),
+    CC BY 4.0 (Haggard), CC0 (Joselodos)'
+materiale-religion-in-rw:
+  description: 'Übersichtsdiagramm „Materiale Religion in der Religionswissenschaft“:
+    vier Zugänge (Rituale, Autorität & Gruppen, Sakrale Texte, Gender) mit je drei
+    Beispielen. Eigene Darstellung, erstellt mit Excalidraw.'
+  creator: Nathan Gibson
+  date: '2026-12-07'
+  source_url: Eigene Darstellung
+  rights: CC BY 4.0
+victor-turner:
+  description: Victor Turner (1920-1983), British cultural anthropologist. Portrait
+    reproduced from the Polish journal Christianitas (https://christianitas.org/site_media/photos/victor-w-turner-1-sized.600px.jpg,
+    accessed 10 December 2026). Photographer and rights holder not identified; reproduced
+    for teaching purposes (fair use).
+  source_url: https://christianitas.org/site_media/photos/victor-w-turner-1-sized.600px.jpg
+  rights: Rights unclear - fair use for teaching
+turner-communitas-cover:
+  description: 'Edith Turner, Communitas: The Anthropology of Collective Joy (Palgrave
+    Macmillan, 2012) - book cover. Publisher cover image, reproduced for teaching
+    purposes (fair use).'
+  source_url: https://m.media-amazon.com/images/I/717iJy8BA2L.jpg
+  rights: Publisher cover image - fair use for teaching
+turner-heart-of-lightness-cover:
+  description: 'Edith Turner, Heart of Lightness: The Life Story of an Anthropologist
+    (Berghahn Books, 2006) - book cover, with the author''s photograph. Publisher
+    cover image, reproduced for teaching purposes (fair use).'
+  source_url: https://www.berghahnbooks.com/covers/TurnerHeart.jpg
+  rights: Publisher cover image - fair use for teaching
+turner-das-ritual-cover:
+  description: 'Umschlag: Victor Turner, Das Ritual. Struktur und Anti-Struktur, übers.
+    v. Sylvia M. Schomburg-Scherff (Campus Bibliothek, 2005). Scan des Umschlags,
+    reproduced for teaching purposes.'
+  source_url: https://www.amazon.de/Das-Ritual-Struktur-Anti-struktur-Bibliothek/dp/3593377624
+turner-victor-edith:
+  description: 'Victor und Edith Turner (undatiert, vermutlich 1950er Jahre). Scan
+    aus: Frank A. Salamone und Marjorie M. Snipes (Hg.), The Intellectual Legacy of
+    Victor and Edith Turner (Lexington Books, 2018), Beitrag von Charlotte Dawson.
+    Wiedergabe für Lehrzwecke (fair use).'
+  source_url: https://www.ebooks.com/en-us/book/346569413/the-intellectual-legacy-of-victor-and-edith-turner/charlotte-dawson/
+babri-masjid-ayodhya:
+  description: 'Babri Masjid, Ayodhya (photographed 1880s, before demolition 1992)
+    — used in: Hayden 2002 (Babri Masjid/Ram Janmabhumi)'
+  creator: Samuel Bourne[1][2] (1834–1912)
+  date: About 1863–1887
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Babri_Masjid_(cropped).jpg
+  rights: Public domain
+dashashwamedh-ghat-varanasi:
+  description: 'Dashashwamedh Ghat, Varanasi (Ganges) — used in: Mazumdar & Mazumdar
+    1993 (Ganges, Benares)'
+  creator: Kasyap
+  date: '2019-02-09T07:16:21'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat_Varanasi.jpg
+  rights: CC BY-SA 4.0
+ferhadija-mosque-banja-luka:
+  description: 'Ferhadija Mosque, Banja Luka (rebuilt) — used in: Hayden 2002 (16th-c.
+    mosque razed 1993)'
+  creator: Dans
+  date: '2025-04-04T10:21:16'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Ferhadija_mosque,_Banja_Luka_(April_2025)_04.jpg
+  rights: CC BY-SA 4.0
+gazi-husrev-beg-mosque-sarajevo:
+  description: 'Gazi-Husrev-beg-Moschee, Sarajevo — osmanische Höhenregel: Kirchen
+    kleiner und niedriger als Moscheen (Hayden 2002, 214)'
+  creator: Aleksandra Đuričić
+  date: '2026-01-01T23:31:21'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Gazi_Husrev-beg%27s_Mosque._Sarajevo_03.jpg
+  rights: CC BY-SA 4.0
+golden-temple-amritsar:
+  description: 'Golden Temple (Harmandir Sahib), Amritsar — used in: Mazumdar & Mazumdar
+    1993 (Sikh sacred structure)'
+  creator: Bernard Gagnon
+  date: '2018-05-04'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Golden_Temple,_Amritsar_01.jpg
+  rights: CC BY-SA 4.0
+grachanica-monastery-kosovo:
+  description: 'Gračanica Monastery, Kosovo — used in: Hayden 2002 (Muslim pilgrims
+    at Orthodox monastery)'
+  creator: Pasztilla aka Attila Terbócs
+  date: '2017-05-26'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Gra%C4%8Danica_Monastery,_Kosovo_%E2%80%93_2017-05_01.jpg
+  rights: CC BY-SA 4.0
+josephs-tomb-nablus:
+  description: 'Joseph''s Tomb (Muslim shrine), Nablus/Shechem — used in: Hayden 2002
+    (contested shrine, Nablus)'
+  creator: Tom Miller
+  date: '2014-06-14'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Joseph%27s_Tomb_in_Shechem.jpg
+  rights: CC BY-SA 2.0
+mahabodhi-temple-bodh-gaya:
+  description: 'Mahabodhi Temple, Bodh Gaya — used in: Mazumdar & Mazumdar 1993 (Gaya,
+    enlightenment)'
+  creator: Sarthak.dhanwantri
+  date: '2018-04-01'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:MahabodhiTempleComplex.jpg
+  rights: CC BY-SA 4.0
+medjugorje-st-james-church:
+  description: 'St James'' Church, Medjugorje — used in: Hayden 2002 (Marian shrine,
+    Bax)'
+  creator: Mariusz Musiał
+  date: '2006-08-04'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Me%C4%91ugorje_St.James_Church.jpg
+  rights: Public domain
+zociste-monastery-kosovo:
+  description: 'Zočište Monastery, Kosovo — used in: Hayden 2002 (shared pilgrimage;
+    church destroyed 1999)'
+  creator: Paweł Cecha
+  date: '2010-04-11'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Zo%C4%8Di%C5%A1te_Monastery.jpg
+  rights: CC BY-SA 3.0
+ajmer-sharif-dargah:
+  description: Ajmer Sharif — Dargah des Muinuddin Chishti, Rajasthan — darga-Konzept
+    wie in Madhi (Hayden 2002, 208)
+  creator: Zuck28
+  date: '2024-02-12'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Night_View_of_Ajmer_Sharif_Dargah.jpg
+  rights: CC BY 4.0
+mustafa-pasha-mosque-skopje:
+  description: 'Mustafa-Paşa-Moschee, Skopje — osmanische Höhenregel: Kirchen kleiner
+    und niedriger als Moscheen (Hayden 2002, 214)'
+  creator: Radosław Botev
+  date: '2018-06-08T10:02:34'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Mustafa_Pasha_Mosque_Skopje_1.jpg
+  rights: CC0
+ostrog-monastery-montenegro:
+  description: Kloster Ostrog, Montenegro — Muslime als Pilger, Priester fühlen sich
+    bedroht (Hayden 2002, 213)
+  creator: Diego Delso
+  date: '2014-04-14T12:50:44'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Monasterio_de_Ostrog,_Montenegro,_2014-04-14,_DD_14.JPG
+  rights: CC BY-SA 3.0
+angkor-wat:
+  description: Angkor Wat, Kambodscha — Tempel als kosmische Achse / heiliger Berg
+    (Mazumdar & Mazumdar 1993, 233)
+  creator: Satdeep Gill
+  date: '2022-09-09T16:46:31'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg
+  rights: CC BY-SA 4.0
+jama-masjid-delhi:
+  description: Jama Masjid, Delhi — Innenhof — Masjid-e-Jami, Freitagsgebet als Glaubensbekräftigung
+    (Mazumdar & Mazumdar 1993, 233)
+  creator: Pinakpani
+  date: '2022-09-10T13:29:30'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Courtyard_of_Jama_Masjid,_in_Delhi_02.jpg
+  rights: CC BY-SA 4.0
+kolam-threshold:
+  description: 'Kolam an der Hausschwelle (Südindien) — Rangoli/Kolam: tägliche Sakralisierung
+    der Schwelle (Mazumdar & Mazumdar 1993, 236)'
+  creator: Durgha B
+  date: '2023-02-03T14:29:39'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Peacock_pair_kolam.jpg
+  rights: CC BY-SA 4.0
+mar-elias-monastery-bethlehem:
+  description: Mar Elyas bei Bethlehem (histor. Aufnahme, Library of Congress) — griechisch-orthodoxer
+    Schrein, von Muslimen und Christen besucht (Bowman, in Hayden 2002, 220)
+  creator: Matson Collection
+  date: '1900'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Bethlehem_and_surroundings._Mar_Elias,_Greek_monastery_LOC_matpc.00967.jpg
+  rights: Public domain
+meenakshi-temple-madurai:
+  description: Meenakshi-Amman-Tempel, Madurai — Gopuram — heilige Struktur, in der
+    Gläubige sich versammeln (Mazumdar & Mazumdar 1993, 233)
+  creator: user:deadrat
+  date: '2011-01-26T16:04:32'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_Amman_Temple_Gopuram.jpg
+  rights: CC BY-SA 3.0
+mount-arafat:
+  description: Dschabal ar-Rahma, Berg Arafat — Ort der Abschiedspredigt des Propheten
+    (Mazumdar & Mazumdar 1993, 233)
+  creator: Edibiz
+  date: '2025-10-25T10:20:06'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Mount_Arafat(Jabal_ar-Ra%E1%B8%A5mah).jpg
+  rights: CC0
+taj-mahal:
+  description: Taj Mahal, Agra — als Ort spiritueller Erfahrung genannt (Mazumdar
+    & Mazumdar 1993, 238)
+  creator: Yann; edited by King of Hearts
+  date: '2010'
+  publisher: Wikimedia Commons
+  source_url: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg
+  rights: CC BY-SA 4.0

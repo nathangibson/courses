@@ -29,7 +29,7 @@ menu:
   - { name: "Polls", url: "poll" }
   - { name: "OLAT", url: "olat" }
 #  - { name: "Chat", url: "chat" }
-#  - { name: "Podcast", url: "podcast" }
+  - { name: "Podcast", url: "podcast" }
 #  - { name: "Rückblick", url: "review" }
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
@@ -61,3 +61,15 @@ cover_image: interreligious-conversation.jpg
 
 reveal-slides:
   background-opacity: 0.3
+
+# Podcast feed: /26comm/podcast.xml — episodes live in _podcasts_26comm/
+podcast:
+  title: "Interreligious communication — Podcast"
+  author: "Nathan Gibson"
+  description: "Episodes on interreligious communication in global crisis and development work (seminar, winter 2026/27)."
+  cover_image: interreligious-conversation.jpg   # assets/img/, min. 1400×1400 px (Apple requirement)
+  category: "Education"
+  subcategory: "Courses"
+  explicit: false
+  # owner_name: "Nathan Gibson"
+  # owner_email: "…"           # required by Apple Podcasts for submission
