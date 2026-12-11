@@ -344,6 +344,26 @@ button[data-toggle="popover"]:hover {
     border-radius: 8px;
 }
 
+/* Caption line under a full-width photo (feature: slide-caption).
+   Usage, directly after the </div> of .layout-photo-full:
+     <p class="slide-caption" markdown="1">Text (Hayden 2002, 213)</p>
+   The caption is reserved vertical space, so the photo's cap is reduced by the
+   same amount — otherwise heading + caption + 720px photo overflow the 900px
+   canvas and the bottom of the image is clipped. */
+.reveal .slides section.present:has(> .slide-caption) .layout-photo-full img,
+.reveal .slides section.present:has(> .slide-caption) .layout-split .image img {
+    max-height: calc(900px - 250px);
+}
+.reveal .slide-caption {
+    flex: 0 0 auto;             /* never stretch; it is the last flex item */
+    margin: 0.5em auto 0;
+    max-width: 92%;
+    font-size: 0.7em;
+    line-height: 1.35;
+    text-align: center;
+    opacity: 0.75;
+}
+
 /* ---------- Course podcast (one per course, see _includes/podcast-episodes.html) ---------- */
 .podcast-subscribe {
     margin: 1.5rem 0 2.5rem;

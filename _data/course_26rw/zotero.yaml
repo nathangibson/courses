@@ -2569,6 +2569,11 @@ references:
       month: 9
       day: 5
   attachments:
+    - title: Notes - Hayden - 2002 - Antagonistic Tolerance Competitive Sharing of Religious Sites in South Asia and the Balkans
+      url: ''
+      path: /Users/nathan/app-files/Zotero/storage/YJTI3NPS/Hayden - 2002 - Antagonistic Tolerance Competitive Sharing of Religious Sites in South Asia and the Balkans.pdf
+      key: YJTI3NPS
+      type: pdf
     - title: PDF
       url: ''
       path: /Users/nathan/app-files/Zotero/storage/T29FKFU8/Hayden - 2002 - Antagonistic Tolerance Competitive Sharing of Religious Sites in South Asia and the Balkans.pdf
@@ -5239,15 +5244,15 @@ references:
   publisher-place: Berlin
   source: www.degruyter.com
   tags:
-    - _podcast
+    - Religion
     - _required
-    - 9-Objekte
+    - Religious Studies
     - Aesthetics of Religion
     - Cultural Studies
     - History of Religion
-    - Religion
-    - Religious Studies
     - Study of Religion
+    - _podcast
+    - 9-Objekte
   title: Materiale Religion
   type: chapter
   URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29000335372/CourseNode/93668888136198/09_Prohl_materialeReligion.pdf
@@ -6543,9 +6548,9 @@ references:
   publisher-place: London
   source: COinS
   tags:
+    - _reference
     - _further-reading
     - _podcast
-    - _reference
     - 9-Objekte
   title: The Routledge handbook of material religion
   type: book
