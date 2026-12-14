@@ -21,7 +21,10 @@
    darktable:history_end="0"
    darktable:iop_order_version="1"
    dc:creator="Chiara Pohl. Used by permission."
-   dc:description="Photo: Chiara Pohl. Used by permission.">
+   dc:description="Photo: Chiara Pohl. Used by permission."
+   exif:GPSLatitude="38,13.99998N"
+   exif:GPSLongitude="34,18E"
+   dc:coverage="Ihlara">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

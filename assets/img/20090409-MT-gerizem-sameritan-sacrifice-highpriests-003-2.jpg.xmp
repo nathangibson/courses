@@ -19,7 +19,10 @@
    darktable:raw_params="0"
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
-   darktable:iop_order_version="1">
+   darktable:iop_order_version="1"
+   exif:GPSLatitude="32,12.05166N"
+   exif:GPSLongitude="35,16.39548E"
+   dc:coverage="Mount Gerizim">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

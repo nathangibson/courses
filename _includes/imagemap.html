@@ -1,0 +1,58 @@
+{%- comment -%}
+  Leaflet map with image pins.
+
+  Coordinates come from each image's XMP sidecar (XMP-exif GPSLatitude/GPSLongitude)
+  via _data/image_locations.yaml — see scripts/extract_image_locations.rb.
+  Credits come from _data/image_credits.yaml.
+
+  Parameters
+    images  optional — comma- or space-separated basenames ("kaaba.jpg") or paths
+            ("assets/img/kaaba.jpg"). Omit to show every image that has coordinates.
+    height  optional — CSS height of the map box, default 520px.
+    id      optional — element id; must be unique on the page.
+    zoom    optional — force an initial zoom instead of fitting all pins.
+
+  Usage
+    {% include imagemap.html %}
+    {% include imagemap.html images="kaaba.jpg, dome-of-the-rock.jpg" height="70vh" %}
+{%- endcomment -%}
+
+{%- assign map_id = include.id | default: "imagemap" -%}
+{%- assign map_height = include.height | default: "520px" -%}
+
+<div class="imagemap"
+     id="{{ map_id }}"
+     data-images="{{ include.images | default: '' }}"
+     {% if include.zoom %}data-zoom="{{ include.zoom }}"{% endif %}
+     style="height: {{ map_height }};"
+     role="region"
+     aria-label="Karte mit Bildpunkten">
+  <noscript>Diese Karte benötigt JavaScript.</noscript>
+</div>
+
+<script type="application/json" class="imagemap-data" data-for="{{ map_id }}">
+[
+{%- for pair in site.data.image_locations -%}
+  {%- assign base = pair[0] -%}
+  {%- assign loc = pair[1] -%}
+  {%- assign stem = base | split: "." | first -%}
+  {%- assign credit = site.data.image_credits[stem] -%}
+  {%- assign src = "/assets/img/" | append: base | relative_url -%}
+  {"src": {{ src | jsonify }},
+   "file": {{ base | jsonify }},
+   "lat": {{ loc.lat }},
+   "lon": {{ loc.lon }},
+   "label": {{ loc.label | default: "" | jsonify }},
+   "credit": {{ credit.creator | default: "" | jsonify }},
+   "rights": {{ credit.rights | default: "" | jsonify }},
+   "source": {{ credit.source_url | default: "" | jsonify }}}{%- unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
+</script>
+
+{%- comment -%}
+  Leaflet itself is loaded by assets/js/imagemap.js on demand (once per page),
+  so several maps on one page never initialise the library twice.
+{%- endcomment -%}
+<link rel="stylesheet" href="{{ '/assets/leaflet/leaflet.css' | relative_url }}">
+<script src="{{ '/assets/js/imagemap.js' | relative_url }}" defer></script>

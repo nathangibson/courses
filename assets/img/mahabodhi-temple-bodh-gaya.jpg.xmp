@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:MahabodhiTempleComplex.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="24,41.76N"
+   exif:GPSLongitude="84,59.478E"
+   dc:coverage="Mahabodhi Temple">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Mahabodhi Temple, Bodh Gaya</rdf:li>

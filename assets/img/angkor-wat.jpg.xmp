@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="13,24.75N"
+   exif:GPSLongitude="103,52.00002E"
+   dc:coverage="Angkor Wat">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Angkor Wat, Kambodscha</rdf:li>

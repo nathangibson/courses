@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Gra%C4%8Danica_Monastery,_Kosovo_%E2%80%93_2017-05_01.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="42,35.89998N"
+   exif:GPSLongitude="21,11.59998E"
+   dc:coverage="Gračanica Monastery">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Gračanica Monastery, Kosovo</rdf:li>

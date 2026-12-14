@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:description="Cooper Hewitt, Smithsonian Design Museum, Print, Synagogue (1809), from &quot;Ackermann's Repository&quot;, https://collection.cooperhewitt.org/objects/18436545/. Public domain.">
+   dc:description="Cooper Hewitt, Smithsonian Design Museum, Print, Synagogue (1809), from &quot;Ackermann's Repository&quot;, https://collection.cooperhewitt.org/objects/18436545/. Public domain."
+   exif:GPSLatitude="51,30.846N"
+   exif:GPSLongitude="0,4.674W"
+   dc:coverage="Great Synagogue of London">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

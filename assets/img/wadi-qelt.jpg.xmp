@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:rights="CC0">
+   dc:rights="CC0"
+   exif:GPSLatitude="31,50.65896N"
+   exif:GPSLongitude="35,24.85542E"
+   dc:coverage="Wadi Qelt">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

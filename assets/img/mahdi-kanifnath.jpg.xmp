@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:rights="CC BY-SA 4.0">
+   dc:rights="CC BY-SA 4.0"
+   exif:GPSLatitude="19,9.312N"
+   exif:GPSLongitude="75,6.27E"
+   dc:coverage="Madhi">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

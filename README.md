@@ -164,3 +164,49 @@ GitHub Pages `--safe` builds will not run it.
 - To preview locally the deployed structure, serve the built `_site` under a
   `/courses/` prefix (e.g. symlink `courses -> _site` and serve the parent);
   `jekyll serve --baseurl` misroutes deep collection subpaths.
+
+## Image-pin maps (Leaflet)
+
+A map of the course's photographs, one pin per located image. Needs no
+per-page bookkeeping: the coordinates live in the image sidecars.
+
+```liquid
+{% include imagemap.html %}                                     <!-- all located images -->
+{% include imagemap.html images="kaaba.jpg, dome-of-the-rock.jpg" height="520px" %}
+```
+
+Parameters: `images` (comma/space-separated basenames or paths, default all),
+`height` (default `520px`), `id` (must be unique per page), `zoom` (force an
+initial zoom instead of fitting the pins). Drag, scroll-zoom and a fullscreen
+button are built in; popups show the image, its caption label and its credit
+from `_data/image_credits.yaml`.
+
+### Adding a location
+
+Coordinates live in the `.xmp` sidecar, so they travel with the image and are
+read by darktable as well:
+
+```bash
+exiftool -XMP-exif:GPSLatitude=51.1784 -XMP-exif:GPSLongitude=-1.8262 \
+         -XMP-dc:Coverage="Stonehenge" assets/img/steinreihe.jpg.xmp
+```
+
+`XMP-dc:Coverage` is the human label shown in the popup; `dc:Title` is used when
+it is empty. On the next build `scripts/extract_image_locations.rb` (fired by
+`_plugins/extract_image_locations_hook.rb` when a sidecar is newer than
+`_data/image_locations.yaml`) regenerates `_data/image_locations.yaml`, and the
+image appears on every map that includes it.
+
+A live inventory is at `/26rw/orte-karte`.
+
+### Leaflet
+
+Vendored in `assets/leaflet/` (BSD-2-Clause, version and provenance in
+`assets/leaflet/README.md`). `assets/js/imagemap.js` loads it once per page, so
+several maps on one page are fine. Tiles come from `tile.openstreetmap.org`
+with attribution — no API key.
+
+Popups are built with the DOM API, never with HTML strings: caption, label and
+credit text must stay text. That is deliberate — it keeps the site clear of
+CVE-2025-69993 (XSS via `bindPopup`), which has no fixed stable Leaflet release
+yet. Keep the rule when extending `imagemap.js`.

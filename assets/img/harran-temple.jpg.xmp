@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:description="Foto von Freelance Grafiker: https://www.pexels.com/de-de/foto/tempelruinen-802847/">
+   dc:description="Foto von Freelance Grafiker: https://www.pexels.com/de-de/foto/tempelruinen-802847/"
+   exif:GPSLatitude="36,52.24998N"
+   exif:GPSLongitude="39,1.5E"
+   dc:coverage="Harran">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

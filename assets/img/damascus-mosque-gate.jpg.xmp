@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:description="Gate of the Great Mosque, Damascus Public domain photograph of 19th-century painting, free to use, no copyright restrictions image - Picryl description More: Gustav Bauernfeind (1848–1904) https://jenikirbyhistory.getarchive.net/amp/media/bauernfeind-gate-mosque-72c600 Gustav Bauernfeind: Das Tor der Omaijaden Moschee in Damaskus">
+   dc:description="Gate of the Great Mosque, Damascus Public domain photograph of 19th-century painting, free to use, no copyright restrictions image - Picryl description More: Gustav Bauernfeind (1848–1904) https://jenikirbyhistory.getarchive.net/amp/media/bauernfeind-gate-mosque-72c600 Gustav Bauernfeind: Das Tor der Omaijaden Moschee in Damaskus"
+   exif:GPSLatitude="33,30.68334N"
+   exif:GPSLongitude="36,18.40002E"
+   dc:coverage="Umayyad Mosque">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

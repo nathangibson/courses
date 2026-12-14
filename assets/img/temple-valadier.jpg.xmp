@@ -23,7 +23,10 @@
    darktable:raw_params="0"
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
-   darktable:iop_order_version="1">
+   darktable:iop_order_version="1"
+   exif:GPSLatitude="43,25.848N"
+   exif:GPSLongitude="12,56.16E"
+   dc:coverage="Sanctuary of Santa Maria infra Saxa, Genga">
    <dc:subject>
     <rdf:Bag>
      <rdf:li>darktable</rdf:li>

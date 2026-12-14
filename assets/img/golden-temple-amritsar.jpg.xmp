@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Golden_Temple,_Amritsar_01.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="31,37.2N"
+   exif:GPSLongitude="74,52.58334E"
+   dc:coverage="Golden Temple">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Golden Temple (Harmandir Sahib), Amritsar</rdf:li>
