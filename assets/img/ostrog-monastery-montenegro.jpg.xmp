@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Monasterio_de_Ostrog,_Montenegro,_2014-04-14,_DD_14.JPG"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 3.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="42,40.5N"
+   exif:GPSLongitude="19,1.75002E"
+   dc:coverage="Ostrog Monastery">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Kloster Ostrog, Montenegro</rdf:li>

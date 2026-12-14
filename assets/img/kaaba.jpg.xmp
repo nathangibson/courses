@@ -23,7 +23,10 @@
    darktable:raw_params="0"
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
-   darktable:iop_order_version="1">
+   darktable:iop_order_version="1"
+   exif:GPSLatitude="21,25.35N"
+   exif:GPSLongitude="39,49.5702E"
+   dc:coverage="Kaaba">
    <dc:subject>
     <rdf:Bag>
      <rdf:li>darktable</rdf:li>

@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_Amman_Temple_Gopuram.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 3.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="9,55.182N"
+   exif:GPSLongitude="78,7.164E"
+   dc:coverage="Meenakshi Temple">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Meenakshi-Amman-Tempel, Madurai — Gopuram</rdf:li>

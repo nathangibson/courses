@@ -22,7 +22,10 @@
    darktable:raw_params="0"
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
-   darktable:iop_order_version="1">
+   darktable:iop_order_version="1"
+   exif:GPSLatitude="31,44.44998N"
+   exif:GPSLongitude="35,27.51666E"
+   dc:coverage="Qumran">
    <dc:subject>
     <rdf:Bag>
      <rdf:li>darktable</rdf:li>

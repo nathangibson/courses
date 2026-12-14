@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Me%C4%91ugorje_St.James_Church.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="Public domain"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="43,12N"
+   exif:GPSLongitude="17,40.99998E"
+   dc:coverage="Medjugorje">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">St James' Church, Medjugorje</rdf:li>

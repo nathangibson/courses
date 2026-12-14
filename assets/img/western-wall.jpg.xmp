@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:description="Western Wall Plaza and Temple Mount by Florian Prischl, https://www.flickr.com/photos/flo_p/12718036224/. CC BY-SA 2.0.">
+   dc:description="Western Wall Plaza and Temple Mount by Florian Prischl, https://www.flickr.com/photos/flo_p/12718036224/. CC BY-SA 2.0."
+   exif:GPSLatitude="31,46.602N"
+   exif:GPSLongitude="35,14.07E"
+   dc:coverage="Western Wall">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

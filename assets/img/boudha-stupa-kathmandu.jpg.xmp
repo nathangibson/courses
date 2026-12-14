@@ -21,7 +21,10 @@
    darktable:raw_params="0"
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
-   darktable:iop_order_version="1">
+   darktable:iop_order_version="1"
+   exif:GPSLatitude="27,43.28334N"
+   exif:GPSLongitude="85,21.71664E"
+   dc:coverage="Boudha Stupa">
    <dc:description>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">CC BY-SA 4.0</rdf:li>

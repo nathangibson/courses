@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="27,10.5N"
+   exif:GPSLongitude="78,2.514E"
+   dc:coverage="Taj Mahal">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Taj Mahal, Agra</rdf:li>

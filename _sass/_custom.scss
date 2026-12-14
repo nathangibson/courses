@@ -407,3 +407,70 @@ button[data-toggle="popover"]:hover {
 .podcast-audio audio { width: 100%; max-width: 640px; }
 .podcast-empty { font-style: italic; opacity: 0.7; }
 .podcast-back { margin-top: 2.5rem; }
+
+/********************************************************************
+ * IMAGE-PIN MAPS (feature: imagemap)
+ * Leaflet map with one pin per located image. Needs Leaflet's own CSS
+ * (assets/leaflet/leaflet.css), which the include links.
+ ********************************************************************/
+.imagemap {
+    width: 100%;
+    min-height: 320px;
+    background: #e9e5dc;          /* placeholder tone while tiles load */
+    border-radius: 6px;
+}
+
+.leaflet-container {
+    font-family: inherit;          /* borrow the course font, not Leaflet's */
+    border-radius: 6px;
+}
+
+.imagemap-popup { width: 260px; }
+.imagemap-popup-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 0 0.4em;
+    border-radius: 3px;
+}
+.imagemap-popup-title {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.25;
+}
+.imagemap-popup-credit {
+    display: block;
+    font-size: 0.72rem;
+    line-height: 1.3;
+    margin-top: 0.25em;
+    color: #666;
+}
+.imagemap-popup-source { font-size: 0.72rem; }
+.imagemap-empty { padding: 1rem; font-style: italic; }
+.imagemap-fullscreen { font-size: 1.1rem; line-height: 1.4; }
+
+/* Full-bleed map on a slide: the reveal canvas is fixed at 1600x900
+   (_layouts/reveal.html), so the height is a px calculation, not a %.
+   !important overrides the inline height the include sets. */
+.reveal .layout-map .imagemap {
+    width: 100%;
+    height: calc(900px - 170px) !important;
+}
+
+/* In fullscreen the map owns the viewport. */
+.imagemap:fullscreen {
+    height: 100vh !important;
+    width: 100vw;
+    border-radius: 0;
+}
+
+/* The default article column is sized for running text (600px, _page.scss),
+   which is too narrow for a map. Widen only the pages that contain one. */
+.page-content:has(.imagemap) {
+    max-width: 100%;
+}
+
+article:has(.imagemap) {
+    width: 100%;
+    max-width: 100%;
+}

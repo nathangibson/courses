@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Zo%C4%8Di%C5%A1te_Monastery.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 3.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="42,22.51668N"
+   exif:GPSLongitude="20,42.13332E"
+   dc:coverage="Zočište Monastery">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Zočište Monastery, Kosovo</rdf:li>

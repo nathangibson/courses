@@ -21,7 +21,10 @@
    darktable:history_end="0"
    darktable:iop_order_version="1"
    dc:creator="by David Chotin"
-   dc:description="Photo by David Chotin, https://www.flickr.com/photos/dchotin/19904482224/in/photostream/. CC BY-ND 2.0.">
+   dc:description="Photo by David Chotin, https://www.flickr.com/photos/dchotin/19904482224/in/photostream/. CC BY-ND 2.0."
+   exif:GPSLatitude="47,29.74998N"
+   exif:GPSLongitude="19,3.64998E"
+   dc:coverage="Dohány Street Synagogue">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

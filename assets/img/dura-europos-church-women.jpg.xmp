@@ -20,7 +20,10 @@
    darktable:auto_presets_applied="0"
    darktable:history_end="0"
    darktable:iop_order_version="1"
-   dc:description="Wall painting from the baptistery of the Dura-Europos house church (ca. 240–245 CE, paint on plaster), &quot;Procession of women,&quot; Yale University Art Gallery, Accession Number 1932.1201c, https://artgallery.yale.edu/collections/objects/34496 (public domain).">
+   dc:description="Wall painting from the baptistery of the Dura-Europos house church (ca. 240–245 CE, paint on plaster), &quot;Procession of women,&quot; Yale University Art Gallery, Accession Number 1932.1201c, https://artgallery.yale.edu/collections/objects/34496 (public domain)."
+   exif:GPSLatitude="34,44.82N"
+   exif:GPSLongitude="40,43.8E"
+   dc:coverage="Dura-Europos">
    <darktable:masks_history>
     <rdf:Seq/>
    </darktable:masks_history>

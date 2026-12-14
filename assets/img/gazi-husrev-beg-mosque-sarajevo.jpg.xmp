@@ -7,7 +7,10 @@
    dc:source="https://commons.wikimedia.org/wiki/File:Gazi_Husrev-beg%27s_Mosque._Sarajevo_03.jpg"
    dc:publisher="Wikimedia Commons"
    dc:rights="CC BY-SA 4.0"
-   xmp:Rating="1">
+   xmp:Rating="1"
+   exif:GPSLatitude="43,51.55002N"
+   exif:GPSLongitude="18,25.74168E"
+   dc:coverage="Gazi Husrev-beg Mosque">
    <dc:title>
     <rdf:Alt>
      <rdf:li xml:lang="x-default">Gazi-Husrev-beg-Moschee, Sarajevo</rdf:li>
