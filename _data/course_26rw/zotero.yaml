@@ -2304,6 +2304,70 @@ references:
   URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29000335372/CourseNode/93668888136198/06_Marabout_Women_Dakar.pdf
   volume: '79'
 
+- id: giebelDiakonieCareExistenzielleKommunikation2013
+  chicago-bibliography: '"DiakonieCare existenzielle Kommunikation, Spiritualität und Selbstsorge in der Pflege ; Curriculum und Arbeitshilfe zur Organisationsentwicklung für Pflegeberufe, Krankenhäuser und Pflegeeinrichtungen."'
+  chicago-note-full: ', "DiakonieCare existenzielle Kommunikation, Spiritualität und Selbstsorge in der Pflege ; Curriculum und Arbeitshilfe zur Organisationsentwicklung für Pflegeberufe, Krankenhäuser und Pflegeeinrichtungen,"'
+  chicago-note-short: ', "DiakonieCare existenzielle Kommunikation, Spiritualität und..,"'
+  citation-key: giebelDiakonieCareExistenzielleKommunikation2013
+  contributor:
+    - family: Giebel
+      given: Astrid
+    - family: Lubatsch
+      given: Heike
+    - family: Meussling-Sentpali
+      given: Annette
+  ISBN: 978-3-7887-2732-1
+  issued:
+    - year: 2013
+  language: de
+  note: 'OCLC: 864511053'
+  publisher: Neukirchener Theologie
+  publisher-place: Neukirchen-Vluyn
+  source: Open WorldCat
+  tags:
+    - spiritual care
+  title: DiakonieCare existenzielle Kommunikation, Spiritualität und Selbstsorge in der Pflege ; Curriculum und Arbeitshilfe zur Organisationsentwicklung für Pflegeberufe, Krankenhäuser und Pflegeeinrichtungen
+  type: book
+  zotero_language: ger
+
+- id: giebelEinsamGesellschaftlicheKirchliche2025
+  abstract: Einsam ist, wer sich einsam fühlt. 10 bis 20 Prozent der Deutschen sind – durch die Corona-Pandemie noch einmal verstärkt – von Einsamkeit betroffen. Einsamkeit wird – anders als Alleinsein – von schmerzlichem Empfinden begleitet, kann nicht willentlich beendet werden und sich negativ auf Wohlbefinden und Gesundheit auswirken. Wie entsteht Einsamkeit? Wie hängt Einsamkeit mit Selbstbild, Beziehungskompetenz, Lebenssinn zusammen? Welche theologischen Perspektiven gibt es in Bezug auf Einsamkeit? Wo erleben Menschen Einsamkeit in kirchlichen Kontexten oder diakonischen Handlungsfeldern? Mit welchen Strategien und Konzepten kann Einsamkeit begegnet werden? Müsste auch die Einsamkeitsprävention – z. B. durch frühzeitige Vermittlung von psychischer Gesundheitskompetenz und Stärkung von zwischenmenschlichen Beziehungen – in den Blick genommen werden? Diesen und weiteren Fragen wird in diesem Aufsatzband nachgegangen.
+  accessed:
+    - year: 2026
+      month: 6
+      day: 8
+  attachments:
+    - title: Submitted Version
+      url: https://d-nb.info/1360639470/04
+      path: /Users/nathan/app-files/Zotero/storage/W44G3NVU/Giebel et al. - 2025 - Einsam Gesellschaftliche, kirchliche und diakonische Perspektiven.pdf
+      key: W44G3NVU
+      type: pdf
+  chicago-bibliography: '"Einsam: Gesellschaftliche, kirchliche und diakonische Perspektiven." . https://doi.org/10.5771/9783374078769'
+  chicago-note-full: ', "Einsam: Gesellschaftliche, kirchliche und diakonische Perspektiven,", https://doi.org/10.5771/9783374078769'
+  chicago-note-short: ', "Einsam: Gesellschaftliche, kirchliche und diakonische..,"'
+  citation-key: giebelEinsamGesellschaftlicheKirchliche2025
+  DOI: 10.5771/9783374078769
+  editor:
+    - family: Giebel
+      given: Astrid
+    - family: Hofmeister
+      given: Georg
+    - family: Hörsch
+      given: Daniel
+    - family: Schuch
+      given: Rüdiger
+  ISBN: 978-3-374-07876-9
+  issued:
+    - year: 2025
+  publisher: Evangelische Verlagsanstalt
+  source: DOI.org (Crossref)
+  tags:
+    - spiritual care
+  title: 'Einsam: Gesellschaftliche, kirchliche und diakonische Perspektiven'
+  title-short: Einsam
+  type: book
+  URL: https://www.nomos-elibrary.de/index.php?doi=10.5771/9783374078769
+
 - id: golanIntroductionDigitalYouth2023
   abstract: Public and academic discourse on the online activities of youth have been stormy and ambivalent at times (Lynn Schofield Clark 2013) [...]
   accessed:
@@ -3970,6 +4034,7 @@ references:
   source: unipub.uni-graz.at
   tags:
     - _required
+    - _further-reading
     - 11-Körper
   title: 'Religiosität und Spiritualität im Krankheitsprozess: Ergebnisse aus einem interdisziplinären Forschungsprojekt von empirischer Religionspsychologie und Pastoralpsychologie'
   type: chapter
@@ -6898,6 +6963,52 @@ references:
   type: chapter
   URL: https://olat-ce.server.uni-frankfurt.de/olat/auth/RepositoryEntry/29000335372/CourseNode/93668888136198/10_Walker+and+Hoyland+-+2018+-+11.+Pilgrimage.pdf
   zotero_language: en
+
+- id: walkerLongitudinalStudyMoral1989
+  abstract: Several issues concerning Gilligan's model of moral orientations and Kohlberg's models of moral stages and moral orientations were examined in a longitudinal study with 233 subjects (from 78 families) who ranged in age from 5 to 63 years. They participated in 2 identical interviews separated by a 2-year interval. In each interview, they discussed hypothetical dilemmas and a personally generated real-life dilemma, which were scored for both moral stage and moral orientation (both Gilligan's and Kohlberg's typologies). Results revealed few violations of the stage sequence over the longitudinal interval, supporting Kohlberg's moral stage model. Sex differences were almost completely absent for both Gilligan's and Kohlberg's moral orientations, although there were clear developmental trends. Hypothetical and real-life dilemmas elicited different moral orientations, especially in terms of Kohlberg's typology. The interrelations between the 2 models of moral orientations were generally weak, indicating that they are not synonymous.
+  attachments:
+    - title: PubMed entry
+      url: http://www.ncbi.nlm.nih.gov/pubmed/2702866
+      path: ''
+      key: YE437CVD
+      type: webpage
+  author:
+    - family: Walker
+      given: L. J.
+  chicago-bibliography: 'Walker, L. J. "A longitudinal study of moral reasoning." Child Development 60, no. 1: 157–166. https://doi.org/10.1111/j.1467-8624.1989.tb02705.x'
+  chicago-note-full: L. J. Walker, "A longitudinal study of moral reasoning," Child Development 60, no. 1, 157–166, https://doi.org/10.1111/j.1467-8624.1989.tb02705.x
+  chicago-note-short: Walker, "A longitudinal study of moral..,"
+  citation-key: walkerLongitudinalStudyMoral1989
+  container-title: Child Development
+  container-title-short: Child Dev.
+  DOI: 10.1111/j.1467-8624.1989.tb02705.x
+  ISSN: 0009-3920
+  issue: '1'
+  issued:
+    - year: 1989
+      month: 2
+  language: en
+  page: 157–166
+  PMID: '2702866'
+  source: PubMed
+  tags:
+    - Adolescent
+    - Adult
+    - Child
+    - Child, Preschool
+    - Female
+    - Humans
+    - Male
+    - Middle Aged
+    - Concept Formation
+    - Longitudinal Studies
+    - Morals
+    - Personality Development
+    - Problem Solving
+  title: A longitudinal study of moral reasoning
+  type: article-journal
+  volume: '60'
+  zotero_language: eng
 
 - id: walthertI1ReligionAls2025
   accessed:
