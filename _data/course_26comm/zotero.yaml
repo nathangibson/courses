@@ -697,7 +697,7 @@ references:
   zotero_language: eng
 
 - id: changCommunicationCultures2024
-  abstract: <a class="link-button" href="https://forms.office.com/r/AAbHaKiAZZ" target="_blank">Staff adoption, adaptation, <br />and feedback</a><br /><br />These resources will prepare culturally and linguistically diverse students for academic study in situations involving intercultural communication.
+  abstract: '[Staff adoption, adaptation, and feedback](https://forms.office.com/r/AAbHaKiAZZ)These resources will prepare culturally and linguistically diverse students for academic study in situations involving intercultural communication.'
   accessed:
     - year: 2026
       month: 10
@@ -1115,7 +1115,7 @@ references:
   page: '20'
   source: uhra.herts.ac.uk
   tags:
-    - _friendship
+    - 12-Preparation-Friendships
   title: 'Im Zweifel für die Zweiflers : Juden und Muslime können nicht miteinander? Von wegen. Warum eine ARD-Serie nicht zu schön ist, um wahr zu sein'
   title-short: Im Zweifel für die Zweiflers
   type: article-journal
@@ -1155,7 +1155,9 @@ references:
   page: 33–61
   source: DOI.org (Crossref)
   tags:
-    - _friendship
+    - _required
+    - 12-Preparation-Friendships
+    - 13-Arndt-Emmerich
   title: 'Jewish-Muslim Friendship Networks: A Study of Intergenerational Boundary Work in Postwar Germany'
   title-short: Jewish-Muslim Friendship Networks
   type: article-journal
@@ -1192,7 +1194,7 @@ references:
   license: unspecified
   source: uhra.herts.ac.uk
   tags:
-    - _friendship
+    - 12-Preparation-Friendships
   title: Juden und Muslime sind keine Feinde
   type: article-journal
   URL: https://uhra.herts.ac.uk/id/eprint/14825/
@@ -1225,11 +1227,11 @@ references:
   source: DOI.org (Datacite)
   tags:
     - Religion
-    - _further-reading
+    - _required
     - Freundschaft
     - Gesellschaftlicher Zusammenhalt
     - Solidarität
-    - _friendship
+    - 13-Arndt-Emmerich
   title: 'Zusammenhalt in Krisenzeiten: Jüdisch-muslimische Freundschaften in Frankfurt am Main'
   title-short: Zusammenhalt in Krisenzeiten
   type: article-journal
@@ -1332,7 +1334,7 @@ references:
       day: 10
   language: de
   tags:
-    - _friendship
+    - 12-Preparation-Friendships
   title: „Freundschaften über religiöse Grenzen hinweg“
   type: webpage
   URL: https://www.fr.de/frankfurt/juden-muslime-frankfurt-freundschaften-ueber-religioese-grenzen-hinweg-92998007.html
@@ -1499,8 +1501,8 @@ references:
   publisher: De Gruyter Mouton
   source: www-degruyterbrill-com.proxy.ub.uni-frankfurt.de
   tags:
-    - _further-reading
-    - _friendship
+    - _required
+    - 12-Preparation-Friendships
   title: Intercultural friendship and communication
   type: chapter
   URL: https://www-degruyterbrill-com.proxy.ub.uni-frankfurt.de/document/doi/10.1515/9781501500060-021/html
@@ -2566,7 +2568,7 @@ references:
   source: DOI.org (Crossref)
   tags:
     - _further-reading
-    - _friendship
+    - 12-Preparation-Friendships
   title: 'Zusammenhalt in Zeiten der Krise: Perspektiven auf „Civic Social Responsibility“ in hessischen Kommunen'
   title-short: Zusammenhalt in Zeiten der Krise
   type: chapter
